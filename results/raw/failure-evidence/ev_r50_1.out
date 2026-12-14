@@ -1,0 +1,72 @@
+[ycsb_trial 06:23:07] 切換 pclive、RP=1
+[ycsb_trial 06:23:11] YCSB load RECORDS=400000
+[2026-12-03 06:23:11.173] YCSB load  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_1_load
+[OVERALL], RunTime(ms), 117015
+[OVERALL], Throughput(ops/sec), 3418.3651668589496
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1161.82126
+[INSERT], 99thPercentileLatency(us), 2503
+dbsize 400002 expected 400000
+[ycsb_trial 06:25:08] trial：read=50% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 06:25:08.423] monitor started on pclive-destination -> /home/student/pclive-results/ev_r50_1/pclive-destination
+[2026-12-03 06:25:08.452] YCSB run  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_1
+[OVERALL], RunTime(ms), 90017
+[OVERALL], Throughput(ops/sec), 1998.8890987257962
+[READ], Operations, 89944
+[READ], AverageLatency(us), 546.8011318153518
+[READ], 99thPercentileLatency(us), 2707
+[UPDATE], Operations, 89990
+[UPDATE], AverageLatency(us), 552.4667407489721
+[UPDATE], 99thPercentileLatency(us), 2827
+ping log -> /home/student/pclive-results/ev_r50_1/ping.csv
+ts,pid,comm,cpu_pct,rss_kb
+06:28:58,486221,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",42.00,5836
+06:28:59,486221,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",51.00,5836
+system used MB: min 1084  peak 2033  (samples 241)
+Shmem peak MB : 619
+criu           peak CPU   51.0%  peak RSS    613.9 MB
+runc           peak CPU    1.0%  peak RSS     11.4 MB
+redis-server   peak CPU    0.0%  peak RSS    612.3 MB
+[2026-12-03 06:29:11.731] monitor stopped -> /home/student/pclive-results/ev_r50_1/pclive-destination
+{
+  "probes": 22652,
+  "ok": 22646,
+  "failed": 6,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.823,
+  "rtt_ms_p99": 4.175,
+  "outages": [
+    {
+      "start": 1796307916.431555,
+      "end": 1796307916.4888768,
+      "ms": 57.3,
+      "recovered": true
+    },
+    {
+      "start": 1796307921.641368,
+      "end": 1796307921.692573,
+      "ms": 51.2,
+      "recovered": true
+    },
+    {
+      "start": 1796307925.131575,
+      "end": 1796307925.184065,
+      "ms": 52.5,
+      "recovered": true
+    },
+    {
+      "start": 1796307930.2185822,
+      "end": 1796307930.270442,
+      "ms": 51.9,
+      "recovered": true
+    },
+    {
+      "start": 1796307932.006645,
+      "end": 1796307932.0575461,
+      "ms": 50.9,
+      "recovered": true
+    },
+    {
+[2026-12-03 06:29:11.839] OK -> /home/student/pclive-results/ev_r50_1
+[ycsb_trial 06:29:11] destination hello=ev_r50_1（預期 ev_r50_1）dbsize=400002（至少 400000）

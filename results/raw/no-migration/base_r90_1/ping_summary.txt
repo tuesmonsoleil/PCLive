@@ -1,0 +1,11 @@
+{
+  "probes": 6019,
+  "ok": 6019,
+  "failed": 0,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.291,
+  "rtt_ms_p99": 0.823,
+  "outages": [],
+  "max_outage_ms": 0
+}

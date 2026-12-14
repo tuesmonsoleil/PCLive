@@ -1,0 +1,131 @@
+Command line: -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r80_2/workload.properties -threads 4 -s -target 2000
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Maximum execution time specified as: 90 secs
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-12-02 22:31:29:364 0 sec: 0 operations; est completion in 0 second [READ: Count=4, Max=64799, Min=53856, Avg=59272, 90=64799, 99=64799, 99.9=64799, 99.99=64799] 
+2026-12-02 22:31:30:152 1 sec: 1851 operations; 1849.15 current ops/sec; est completion in 12 days 12 hours [READ: Count=1481, Max=20991, Min=224, Avg=839.52, 90=1597, 99=5947, 99.9=16831, 99.99=20991] [UPDATE: Count=369, Max=10527, Min=315, Avg=917.89, 90=1631, 99=5335, 99.9=10527, 99.99=10527] 
+2026-12-02 22:31:31:152 2 sec: 3842 operations; 1991 current ops/sec; est completion in 12 days 1 hour [READ: Count=1611, Max=10895, Min=258, Avg=1015.21, 90=2177, 99=5215, 99.9=7383, 99.99=10895] [UPDATE: Count=377, Max=7691, Min=256, Avg=1028.79, 90=2267, 99=4555, 99.9=7691, 99.99=7691] 
+2026-12-02 22:31:32:152 3 sec: 5850 operations; 2010.01 current ops/sec; est completion in 11 days 20 hours [READ: Count=1628, Max=16247, Min=225, Avg=664.31, 90=778, 99=5703, 99.9=14023, 99.99=16247] [UPDATE: Count=381, Max=11231, Min=277, Avg=686.25, 90=953, 99=5739, 99.9=11231, 99.99=11231] 
+2026-12-02 22:31:33:152 4 sec: 7848 operations; 1998 current ops/sec; est completion in 11 days 19 hours [READ: Count=1609, Max=20191, Min=227, Avg=1255.4, 90=2623, 99=6831, 99.9=18255, 99.99=20191] [UPDATE: Count=395, Max=16071, Min=269, Avg=1320.75, 90=2789, 99=6579, 99.9=16071, 99.99=16071] 
+2026-12-02 22:31:34:152 5 sec: 9847 operations; 1997 current ops/sec; est completion in 11 days 18 hours [READ: Count=1615, Max=9831, Min=219, Avg=1015.54, 90=2243, 99=4675, 99.9=7495, 99.99=9831] [UPDATE: Count=377, Max=5651, Min=292, Avg=1051.97, 90=2225, 99=4435, 99.9=5651, 99.99=5651] 
+2026-12-02 22:31:35:152 6 sec: 11844 operations; 1997 current ops/sec; est completion in 11 days 17 hours [READ: Count=1585, Max=11823, Min=255, Avg=1539.19, 90=3249, 99=6547, 99.9=10359, 99.99=11823] [UPDATE: Count=412, Max=10535, Min=224, Avg=1489.51, 90=3127, 99=5423, 99.9=10535, 99.99=10535] 
+2026-12-02 22:31:36:152 7 sec: 13844 operations; 2000 current ops/sec; est completion in 11 days 16 hours [READ: Count=1617, Max=11647, Min=248, Avg=1272.88, 90=3193, 99=8375, 99.9=11279, 99.99=11647] [UPDATE: Count=383, Max=14879, Min=295, Avg=1305.42, 90=2829, 99=7499, 99.9=14879, 99.99=14879] 
+2026-12-02 22:31:37:152 8 sec: 15851 operations; 2007 current ops/sec; est completion in 11 days 16 hours [READ: Count=1576, Max=15063, Min=233, Avg=1510.26, 90=3261, 99=7739, 99.9=14519, 99.99=15063] [UPDATE: Count=431, Max=14935, Min=277, Avg=1604.35, 90=3379, 99=7327, 99.9=14935, 99.99=14935] 
+2026-12-02 22:31:38:153 9 sec: 17851 operations; 2000 current ops/sec; est completion in 11 days 16 hours [READ: Count=1578, Max=10231, Min=225, Avg=992.6, 90=2059, 99=4739, 99.9=5907, 99.99=10231] [UPDATE: Count=422, Max=9199, Min=275, Avg=1068.62, 90=2191, 99=5075, 99.9=9199, 99.99=9199] 
+2026-12-02 22:31:39:153 10 sec: 19838 operations; 1985.01 current ops/sec; est completion in 11 days 16 hours [READ: Count=1585, Max=15383, Min=238, Avg=1272.18, 90=2795, 99=7415, 99.9=12119, 99.99=15383] [UPDATE: Count=402, Max=15095, Min=244, Avg=1398.48, 90=3143, 99=7763, 99.9=15095, 99.99=15095] 
+2026-12-02 22:31:40:152 11 sec: 21846 operations; 2012.02 current ops/sec; est completion in 11 days 15 hours [READ: Count=1614, Max=8567, Min=249, Avg=1059.96, 90=2255, 99=5231, 99.9=6831, 99.99=8567] [UPDATE: Count=394, Max=7267, Min=268, Avg=1137.43, 90=2349, 99=6427, 99.9=7267, 99.99=7267] 
+2026-12-02 22:31:41:152 12 sec: 23851 operations; 2005 current ops/sec; est completion in 11 days 15 hours [READ: Count=1615, Max=11199, Min=207, Avg=856.83, 90=1996, 99=4943, 99.9=8115, 99.99=11199] [UPDATE: Count=391, Max=5759, Min=263, Avg=860.79, 90=1878, 99=3901, 99.9=5759, 99.99=5759] 
+2026-12-02 22:31:42:153 13 sec: 25848 operations; 1993.01 current ops/sec; est completion in 11 days 15 hours [READ: Count=1596, Max=10135, Min=197, Avg=949.47, 90=2389, 99=5591, 99.9=8943, 99.99=10135] [UPDATE: Count=403, Max=9079, Min=245, Avg=1079.15, 90=2913, 99=5727, 99.9=9079, 99.99=9079] 
+2026-12-02 22:31:43:152 14 sec: 27844 operations; 1998 current ops/sec; est completion in 11 days 15 hours [READ: Count=1586, Max=10103, Min=229, Avg=1244.42, 90=2867, 99=6831, 99.9=9591, 99.99=10103] [UPDATE: Count=407, Max=9263, Min=288, Avg=1487.35, 90=3601, 99=7003, 99.9=9263, 99.99=9263] 
+2026-12-02 22:31:44:152 15 sec: 29480 operations; 1636 current ops/sec; est completion in 11 days 18 hours [READ: Count=1276, Max=19727, Min=194, Avg=1697.24, 90=4759, 99=10911, 99.9=19295, 99.99=19727] [UPDATE: Count=360, Max=13255, Min=244, Avg=1596.19, 90=4359, 99=9575, 99.9=13255, 99.99=13255] 
+2026-12-02 22:31:45:160 16 sec: 31421 operations; 1927.51 current ops/sec; est completion in 11 days 19 hours [READ: Count=1558, Max=84415, Min=238, Avg=1993.98, 90=4979, 99=11567, 99.9=25551, 99.99=84415] [UPDATE: Count=383, Max=85055, Min=213, Avg=2323.74, 90=5215, 99=16023, 99.9=85055, 99.99=85055] 
+2026-12-02 22:31:46:153 17 sec: 33254 operations; 1845.92 current ops/sec; est completion in 11 days 20 hours [READ: Count=1475, Max=216447, Min=237, Avg=2223.39, 90=3227, 99=7467, 99.9=207871, 99.99=216447] [UPDATE: Count=358, Max=7535, Min=326, Avg=1827.74, 90=3863, 99=5959, 99.9=7535, 99.99=7535] 
+2026-12-02 22:31:47:152 18 sec: 35062 operations; 1808 current ops/sec; est completion in 11 days 21 hours [READ: Count=1425, Max=215167, Min=198, Avg=2243.63, 90=3559, 99=6643, 99.9=208767, 99.99=215167] [UPDATE: Count=384, Max=7839, Min=274, Avg=1966.28, 90=3951, 99=6939, 99.9=7839, 99.99=7839] 
+2026-12-02 22:31:48:152 19 sec: 36592 operations; 1530 current ops/sec; est completion in 12 days [READ: Count=1224, Max=19711, Min=271, Avg=2578.68, 90=5135, 99=11423, 99.9=14639, 99.99=19711] [UPDATE: Count=305, Max=17471, Min=277, Avg=2653.09, 90=5403, 99=9159, 99.9=17471, 99.99=17471] 
+2026-12-02 22:31:49:152 20 sec: 39850 operations; 3261.26 current ops/sec; est completion in 11 days 14 hours [READ: Count=2597, Max=14631, Min=174, Avg=1127.69, 90=2431, 99=6695, 99.9=13559, 99.99=14631] [UPDATE: Count=662, Max=13671, Min=247, Avg=1121.39, 90=2329, 99=7927, 99.9=13199, 99.99=13671] 
+2026-12-02 22:31:50:153 21 sec: 41851 operations; 1997.01 current ops/sec; est completion in 11 days 14 hours [READ: Count=1612, Max=12887, Min=238, Avg=1027.6, 90=2481, 99=7223, 99.9=9799, 99.99=12887] [UPDATE: Count=388, Max=10975, Min=257, Avg=1031.38, 90=2379, 99=7503, 99.9=10975, 99.99=10975] 
+2026-12-02 22:31:51:152 22 sec: 43847 operations; 1998 current ops/sec; est completion in 11 days 14 hours [READ: Count=1597, Max=12359, Min=241, Avg=941.43, 90=2201, 99=5327, 99.9=7967, 99.99=12359] [UPDATE: Count=400, Max=7399, Min=268, Avg=978.76, 90=2205, 99=4899, 99.9=7399, 99.99=7399] 
+2026-12-02 22:31:52:153 23 sec: 45854 operations; 2007 current ops/sec; est completion in 11 days 14 hours [READ: Count=1603, Max=98687, Min=191, Avg=1330.14, 90=2539, 99=5659, 99.9=96447, 99.99=98687] [UPDATE: Count=404, Max=96767, Min=273, Avg=1429.62, 90=2757, 99=5095, 99.9=96767, 99.99=96767] 
+2026-12-02 22:31:53:152 24 sec: 47851 operations; 1999 current ops/sec; est completion in 11 days 14 hours [READ: Count=1569, Max=6735, Min=219, Avg=493.08, 90=716, 99=1893, 99.9=3009, 99.99=6735] [UPDATE: Count=427, Max=2285, Min=241, Avg=494.62, 90=696, 99=1522, 99.9=2285, 99.99=2285] 
+2026-12-02 22:31:54:152 25 sec: 49787 operations; 1934.07 current ops/sec; est completion in 11 days 14 hours [READ: Count=1555, Max=12191, Min=218, Avg=574.87, 90=868, 99=2685, 99.9=8879, 99.99=12191] [UPDATE: Count=381, Max=12007, Min=250, Avg=645.83, 90=899, 99=3539, 99.9=12007, 99.99=12007] 
+2026-12-02 22:31:55:152 26 sec: 51847 operations; 2060 current ops/sec; est completion in 11 days 14 hours [READ: Count=1659, Max=57695, Min=215, Avg=945.36, 90=1663, 99=4013, 99.9=56447, 99.99=57695] [UPDATE: Count=403, Max=9607, Min=248, Avg=853.87, 90=1629, 99=3781, 99.9=9607, 99.99=9607] 
+2026-12-02 22:31:56:153 27 sec: 53851 operations; 2004 current ops/sec; est completion in 11 days 14 hours [READ: Count=1618, Max=6887, Min=223, Avg=647.34, 90=1134, 99=3403, 99.9=4899, 99.99=6887] [UPDATE: Count=386, Max=6195, Min=218, Avg=666.96, 90=1127, 99=2953, 99.9=6195, 99.99=6195] 
+2026-12-02 22:31:57:152 28 sec: 55495 operations; 1645.65 current ops/sec; est completion in 11 days 16 hours [READ: Count=1287, Max=167423, Min=209, Avg=1182.09, 90=1284, 99=3911, 99.9=167295, 99.99=167423] [UPDATE: Count=358, Max=4115, Min=268, Avg=688.55, 90=1322, 99=3115, 99.9=4115, 99.99=4115] 
+2026-12-02 22:31:58:152 29 sec: 57851 operations; 2353.65 current ops/sec; est completion in 11 days 14 hours [READ: Count=1865, Max=9719, Min=211, Avg=779.21, 90=1618, 99=3591, 99.9=5703, 99.99=9719] [UPDATE: Count=488, Max=10047, Min=263, Avg=805.94, 90=1625, 99=4631, 99.9=10047, 99.99=10047] 
+2026-12-02 22:31:59:152 30 sec: 59850 operations; 2001 current ops/sec; est completion in 11 days 14 hours [READ: Count=1602, Max=8823, Min=210, Avg=539.01, 90=880, 99=2231, 99.9=3469, 99.99=8823] [UPDATE: Count=398, Max=2953, Min=268, Avg=522.66, 90=867, 99=1846, 99.9=2953, 99.99=2953] 
+2026-12-02 22:32:00:154 31 sec: 61487 operations; 1633.73 current ops/sec; est completion in 11 days 16 hours [READ: Count=1334, Max=4399, Min=219, Avg=535, 90=796, 99=2593, 99.9=4339, 99.99=4399] [UPDATE: Count=302, Max=4203, Min=224, Avg=573.55, 90=986, 99=2721, 99.9=4203, 99.99=4203] 
+2026-12-02 22:32:01:152 32 sec: 61487 operations; 0 current ops/sec; est completion in 12 days 1 hour [READ: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [UPDATE: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.SocketTimeoutException: Read timed out
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:202)
+	at redis.clients.util.RedisInputStream.readByte(RedisInputStream.java:40)
+	at redis.clients.jedis.Protocol.process(Protocol.java:151)
+	at redis.clients.jedis.Protocol.read(Protocol.java:215)
+	at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:340)
+	at redis.clients.jedis.Connection.getBinaryMultiBulkReply(Connection.java:276)
+	at redis.clients.jedis.Jedis.hgetAll(Jedis.java:848)
+	at site.ycsb.db.RedisClient.read(RedisClient.java:118)
+	at site.ycsb.DBWrapper.read(DBWrapper.java:135)
+	at site.ycsb.workloads.CoreWorkload.doTransactionRead(CoreWorkload.java:722)
+	at site.ycsb.workloads.CoreWorkload.doTransaction(CoreWorkload.java:644)
+	at site.ycsb.ClientThread.run(ClientThread.java:122)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:126)
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:196)
+	... 12 more
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.SocketTimeoutException: Read timed out
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:202)
+	at redis.clients.util.RedisInputStream.readByte(RedisInputStream.java:40)
+	at redis.clients.jedis.Protocol.process(Protocol.java:151)
+	at redis.clients.jedis.Protocol.read(Protocol.java:215)
+	at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:340)
+	at redis.clients.jedis.Connection.getStatusCodeReply(Connection.java:239)
+	at redis.clients.jedis.Jedis.hmset(Jedis.java:705)
+	at site.ycsb.db.RedisClient.update(RedisClient.java:156)
+	at site.ycsb.DBWrapper.update(DBWrapper.java:198)
+	at site.ycsb.workloads.CoreWorkload.doTransactionUpdate(CoreWorkload.java:814)
+	at site.ycsb.workloads.CoreWorkload.doTransaction(CoreWorkload.java:647)
+	at site.ycsb.ClientThread.run(ClientThread.java:122)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:126)
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:196)
+	... 12 more
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.SocketTimeoutException: Read timed out
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:202)
+	at redis.clients.util.RedisInputStream.readByte(RedisInputStream.java:40)
+	at redis.clients.jedis.Protocol.process(Protocol.java:151)
+	at redis.clients.jedis.Protocol.read(Protocol.java:215)
+	at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:340)
+	at redis.clients.jedis.Connection.getBinaryMultiBulkReply(Connection.java:276)
+	at redis.clients.jedis.Jedis.hgetAll(Jedis.java:848)
+	at site.ycsb.db.RedisClient.read(RedisClient.java:118)
+	at site.ycsb.DBWrapper.read(DBWrapper.java:135)
+	at site.ycsb.workloads.CoreWorkload.doTransactionRead(CoreWorkload.java:722)
+	at site.ycsb.workloads.CoreWorkload.doTransaction(CoreWorkload.java:644)
+	at site.ycsb.ClientThread.run(ClientThread.java:122)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:126)
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:196)
+	... 12 more
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.SocketTimeoutException: Read timed out
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:202)
+	at redis.clients.util.RedisInputStream.readByte(RedisInputStream.java:40)
+	at redis.clients.jedis.Protocol.process(Protocol.java:151)
+	at redis.clients.jedis.Protocol.read(Protocol.java:215)
+	at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:340)
+	at redis.clients.jedis.Connection.getBinaryMultiBulkReply(Connection.java:276)
+	at redis.clients.jedis.Jedis.hgetAll(Jedis.java:848)
+	at site.ycsb.db.RedisClient.read(RedisClient.java:118)
+	at site.ycsb.DBWrapper.read(DBWrapper.java:135)
+	at site.ycsb.workloads.CoreWorkload.doTransactionRead(CoreWorkload.java:722)
+	at site.ycsb.workloads.CoreWorkload.doTransaction(CoreWorkload.java:644)
+	at site.ycsb.ClientThread.run(ClientThread.java:122)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:126)
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:196)
+	... 12 more

@@ -1,0 +1,446 @@
+Linux 5.15.0-139-generic (pclive-destination) 	12/02/26 	_x86_64_	(2 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:27     1000    434442    0.00    0.00    0.00    0.00    0.00     0      1.96      0.00    2644     716   0.01  sar -u 1 
+22:17:27     1000    434443    0.00    0.00    0.00    0.00    0.00     1      2.94      0.00    2644     656   0.01  sar -r 1 
+22:17:27     1000    434444    0.00    1.96    0.00    0.98    1.96     1   1448.04      0.00   11460    9080   0.15  pidstat -u -r -h -l 1 
+22:17:27     1000    434445    0.00    0.00    0.00    0.00    0.00     0     74.51      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:27     1000    434446    0.00    0.00    0.00    0.00    0.00     1     72.55      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:27     1000    434455    0.00    0.00    0.00    0.00    0.00     1    127.45      0.00    4100    2272   0.04  sadc 1 -Z -S A_NULL A_MEMORY 
+22:17:27     1000    434456    3.92    1.96    0.00    0.98    5.88     1   1563.73      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:27     1000    434457    0.00    0.00    0.00    0.00    0.00     0    466.67      0.00    9500    3264   0.05  bash ./run_ycsb.sh run 90 baseline_rp1_r90_3 
+22:17:27     1000    434458    0.00    0.00    0.00    0.00    0.00     0     85.29      0.00    8084     576   0.01  sleep 15 
+22:17:27     1000    434473   78.43   24.51    0.00    0.00  102.94     1   8358.82      7.84 4105780   56080   0.92  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:27     1000    434500    0.00    0.00    0.00    0.00    0.00     0     79.41      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:28     1000    434444    1.00    2.00    0.00    1.00    3.00     1    120.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:28     1000    434446    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:28     1000    434456    1.00    1.00    0.00    2.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:28     1000    434473   59.00   28.00    0.00    0.00   87.00     1   4057.00      0.00 4105780   68048   1.12  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:28     1000    434503    0.00    0.00    0.00    1.00    0.00     1     80.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:29        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:29      104       598    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00  224352    5064   0.08  /usr/sbin/rsyslogd -n -iNONE 
+22:17:29     1000      1166    0.00    1.00    0.00    1.00    1.00     1    232.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:17:29     1000      1174    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  585216   24160   0.40  /usr/libexec/tracker-miner-fs 
+22:17:29     1000      1177    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00    9260    6552   0.11  /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:17:29     1000      1404    1.00    0.00    0.00    0.00    1.00     0     44.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:29        0      5204    1.00    0.00    0.00    0.00    1.00     1      1.00     91.00  143644   96728   1.60  /lib/systemd/systemd-journald 
+22:17:29        0    434354    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:0-events
+22:17:29     1000    434444    2.00    3.00    0.00   11.00    5.00     0      6.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:29     1000    434445    0.00    0.00    0.00    0.00    0.00     0    130.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:29     1000    434446    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:29     1000    434456    2.00    1.00    0.00    3.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:29     1000    434473   31.00   28.00    0.00    0.00   59.00     1   1528.00      0.00 4105780   73856   1.22  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:29     1000    434511   13.00    4.00    0.00    1.00   17.00     0   3810.00      8.00  434692   29100   0.48  /usr/libexec/tracker-store 
+22:17:29     1000    434518    5.00    8.00    0.00    6.00   13.00     1   1942.00      0.00 1049572   25004   0.41  /usr/libexec/tracker-extract 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:30        0        22    0.00    2.00    0.00    2.00    2.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:30     1000      1166    0.00    0.00    0.00    0.00    0.00     1     11.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:17:30     1000      1177    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00    9260    6552   0.11  /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:17:30     1000      1217    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00  316736    8688   0.14  /usr/libexec/gvfs-afc-volume-monitor 
+22:17:30     1000      1241    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00  237988    6996   0.12  /usr/libexec/gvfs-gphoto2-volume-monitor 
+22:17:30     1000      1404    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:30     1000      1716    0.00    0.00    0.00    0.00    0.00     0      0.00      1.00  162268    6520   0.11  /usr/libexec/gvfsd-metadata 
+22:17:30        0      5204    0.00    0.00    0.00    0.00    0.00     1      0.00      8.00  143644   96728   1.60  /lib/systemd/systemd-journald 
+22:17:30     1000    434444    1.00    2.00    0.00    3.00    3.00     1      2.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:30     1000    434445    0.00    0.00    0.00    0.00    0.00     0     23.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:30     1000    434456    1.00    3.00    0.00    3.00    4.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:30     1000    434473   52.00   42.00    0.00    0.00   94.00     1    122.00      0.00 4105780   74912   1.24  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:30     1000    434511    3.00    2.00    0.00    1.00    5.00     0    283.00      0.00  435156   29888   0.49  /usr/libexec/tracker-store 
+22:17:30     1000    434518   11.00   13.00    0.00    7.00   24.00     1   1812.00      0.00 1211816   34880   0.58  /usr/libexec/tracker-extract 
+22:17:30     1000    434534    0.00    2.00    0.00    6.00    2.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:30     1000    434537    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:31     1000    434444    0.00    1.00    0.00    0.00    1.00     1      3.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:31     1000    434445    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:31     1000    434446    0.00    0.00    0.00    0.00    0.00     0     74.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:31     1000    434456    2.00    1.00    0.00    2.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:31     1000    434473   45.00   23.00    0.00    0.00   68.00     1   1049.00      0.00 4105780   78868   1.30  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:31     1000    434544    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    8084     516   0.01  sleep 1 
+22:17:31     1000    434547    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:32        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:32     1000    434444    0.00    2.00    0.00    1.00    2.00     1      1.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:32     1000    434445    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:32     1000    434446    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:32     1000    434456    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:32     1000    434473   16.00   23.00    0.00    0.00   39.00     1   1612.00      0.00 4105780   78136   1.29  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:32     1000    434550    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     512   0.01  sleep 1 
+22:17:32     1000    434553    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:33        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:33     1000    434444    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:33     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:33     1000    434446    0.00    1.00    0.00    0.00    1.00     0     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:33     1000    434456    1.00    2.00    0.00    0.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:33     1000    434473   15.00   21.00    0.00    0.00   36.00     1   1602.00      0.00 4105780   84736   1.40  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:33     1000    434556    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:33     1000    434559    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:34     1000    434444    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:34     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:34     1000    434446    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:34     1000    434456    2.00    0.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:34     1000    434473   10.00   16.00    0.00    0.00   26.00     1   1588.00      0.00 4105780   91072   1.50  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:34     1000    434562    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     584   0.01  sleep 1 
+22:17:34     1000    434565    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:35        0        90    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kworker/0:1H-kblockd
+22:17:35     1000    434444    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:35     1000    434445    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:35     1000    434446    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:35     1000    434456    2.00    1.00    0.00    0.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:35     1000    434473   13.00   17.00    0.00    0.00   30.00     1   1624.00      0.00 4105780   97936   1.61  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:35     1000    434568    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+22:17:35     1000    434571    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:36        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:36     1000    434444    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:36     1000    434445    0.00    1.00    0.00    0.00    1.00     0     75.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:36     1000    434446    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:36     1000    434456    2.00    0.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:36     1000    434473   12.00   21.00    0.00    0.00   33.00     1   1666.00      0.00 4105780  104536   1.72  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:36     1000    434574    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:36     1000    434577    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:37     1000    434444    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:37     1000    434445    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:37     1000    434446    0.00    0.00    0.00    0.00    0.00     1     75.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:37     1000    434456    2.00    0.00    0.00    0.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:37     1000    434473   11.00   18.00    0.00    0.00   29.00     1   1634.00      0.00 4105780  110872   1.83  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:37     1000    434580    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     584   0.01  sleep 1 
+22:17:37     1000    434583    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:38        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:38     1000    434444    0.00    2.00    0.00    1.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:38     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:38     1000    434446    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:38     1000    434456    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:38     1000    434473   12.00   16.00    0.00    0.00   28.00     1    160.00      0.00 4105780  111656   1.84  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:38     1000    434586    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     584   0.01  sleep 1 
+22:17:38     1000    434589    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:39        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:39     1000      1404    2.00    0.00    0.00    1.00    2.00     0      5.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:39     1000    434444    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:39     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:39     1000    434446    0.00    0.00    0.00    0.00    0.00     1     74.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:39     1000    434456    2.00    1.00    0.00    1.00    3.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:39     1000    434473   14.00   15.00    0.00    0.00   29.00     1      4.00      0.00 4105780  111656   1.84  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:39     1000    434592    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     584   0.01  sleep 1 
+22:17:39     1000    434595    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:40     1000      1166    0.00    0.00    0.00    0.00    0.00     1     15.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:17:40     1000      1180    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  240204    7412   0.12  /usr/bin/gnome-keyring-daemon --daemonize --login 
+22:17:40     1000      1404    1.00    0.00    0.00    0.00    1.00     0     39.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:40        0      5204    0.00    0.00    0.00    1.00    0.00     1      0.00      7.00  143644   96732   1.60  /lib/systemd/systemd-journald 
+22:17:40     1000    434444    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:40     1000    434445    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:40     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:40     1000    434456    1.00    2.00    0.00    2.00    3.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:40     1000    434473   14.00   16.00    0.00    0.00   30.00     1    150.00      0.00 4105780  112184   1.85  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:40     1000    434598    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     584   0.01  sleep 1 
+22:17:40     1000    434601    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:41        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:41     1000    434434    0.00    0.00    0.00    0.00    0.00     0     58.00      0.00    9500    3340   0.06  bash ./trial_run.sh 90 baseline_rp1_r90_3 
+22:17:41     1000    434444    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:41     1000    434445    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:41     1000    434446    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:41     1000    434456    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:41     1000    434473   20.00   12.00    0.00    0.00   32.00     1     29.00      0.00 4105780  112184   1.85  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:41     1000    434604    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     584   0.01  sleep 1 
+22:17:41     1000    434607    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     512   0.01  sleep 1 
+22:17:41     1000    434610    0.00    0.00    0.00    0.00    0.00     1    440.00      0.00    9500    3260   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:17:41     1000    434616    0.00    0.00    0.00    0.00    0.00     0     70.00      0.00    9500    1864   0.03  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:17:41     1000    434617    0.00    0.00    0.00    0.00    0.00     1    104.00      0.00    8284     640   0.01  timeout 240 ssh -o BatchMode=yes student@10.0.50.3 cd ~/b_scripts && sudo rm -f /var/tmp/pclive_results/*.ts && sudo ./src_migrate.sh 
+22:17:41     1000    434618    0.00    0.00    0.00    0.00    0.00     0    346.00      0.00   14624    6352   0.10  ssh -o BatchMode=yes student@10.0.50.3 cd ~/b_scripts && sudo rm -f /var/tmp/pclive_results/*.ts && sudo ./src_migrate.sh 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:42        0        14    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  rcu_sched
+22:17:42        0        22    0.00    5.00    0.00    1.00    5.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:42        0    434367    0.00   11.00    0.00    4.00   11.00     0      5.00      0.00   10524    3984   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log 
+22:17:42     1000    434444    1.00    3.00    0.00    1.00    4.00     1      2.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:42     1000    434445    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:42     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:42     1000    434456    1.00    2.00    0.00    3.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:42     1000    434473    7.00   17.00    0.00    0.00   24.00     1      2.00      0.00 4105780  112184   1.85  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:42     1000    434610    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00    9500    3260   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:17:42     1000    434618    1.00    0.00    0.00    0.00    1.00     0      3.00      0.00   14624    6352   0.10  ssh -o BatchMode=yes student@10.0.50.3 cd ~/b_scripts && sudo rm -f /var/tmp/pclive_results/*.ts && sudo ./src_migrate.sh 
+22:17:42     1000    434621    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:42     1000    434624    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:43        0        22    0.00   17.00    0.00    0.00   17.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:43        0    434367    0.00   34.00    0.00   18.00   34.00     0      0.00      0.00   10524    3984   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log 
+22:17:43     1000    434444    0.00    4.00    0.00    1.00    4.00     1      2.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:43     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:43     1000    434446    0.00    1.00    0.00    0.00    1.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:43     1000    434456    0.00    2.00    0.00    3.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:43     1000    434473    9.00   26.00    0.00    0.00   35.00     1      1.00      0.00 4105780  112184   1.85  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:43     1000    434627    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     576   0.01  sleep 1 
+22:17:43     1000    434630    0.00    0.00    0.00    1.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:44        0        22    0.00   16.00    0.00    0.00   16.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:44        0    434367    0.00   32.00    0.00   17.00   32.00     0      0.00      0.00   10524    3984   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log 
+22:17:44     1000    434444    0.00    4.00    0.00    2.00    4.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:44     1000    434445    0.00    1.00    0.00    0.00    1.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:44     1000    434446    0.00    1.00    0.00    0.00    1.00     1     75.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:44     1000    434456    2.00    5.00    0.00    8.00    7.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:44     1000    434473    5.00   31.00    0.00    0.00   36.00     1      4.00      0.00 4105780  112184   1.85  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:44     1000    434633    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:44     1000    434636    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:45        0        22    0.00   16.83    0.00    0.99   16.83     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:45        0    434367    0.99   40.59    0.00   12.87   41.58     0      0.00      0.00   10524    3984   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log 
+22:17:45     1000    434444    0.00    3.96    0.00    0.99    3.96     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:45     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.22      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:45     1000    434446    0.00    0.00    0.00    0.00    0.00     1     75.25      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:45     1000    434456    0.99    2.97    0.00    7.92    3.96     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:45     1000    434473    3.96   20.79    0.00    0.00   24.75     1    121.78      0.00 4105780  112712   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:45     1000    434639    0.00    0.00    0.00    0.00    0.00     0     80.20      0.00    8084     516   0.01  sleep 1 
+22:17:45     1000    434642    0.00    0.00    0.00    0.00    0.00     1     81.19      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:46        0        22    0.00    6.00    0.00    0.00    6.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:46        0    434296    0.00    0.00    0.00    0.00    0.00     0     85.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:46     1000    434444    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:46     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:46     1000    434446    0.00    1.00    0.00    1.00    1.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:46     1000    434456    1.00    1.00    0.00    1.00    2.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:46     1000    434473    9.00   24.00    0.00    0.00   33.00     1     76.00      0.00 4105780  112712   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:46     1000    434610    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00    9500    3260   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:17:46     1000    434645    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     516   0.01  sleep 1 
+22:17:46     1000    434648    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     520   0.01  sleep 1 
+22:17:46        0    434651    0.00    0.00    0.00    0.00    0.00     0    325.00      0.00   10460    3996   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/2 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps2.log 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:47        0    434354    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:0-events
+22:17:47     1000    434444    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:47     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:47     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:47     1000    434456    2.00    1.00    0.00    1.00    3.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:47     1000    434473    7.00   17.00    0.00    0.00   24.00     1      1.00      0.00 4105780  112712   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:47     1000    434654    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     584   0.01  sleep 1 
+22:17:47     1000    434657    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:48        0        22    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:48     1000    434444    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:48     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:48     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:48     1000    434456    1.00    2.00    0.00    1.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:48     1000    434473    8.00   16.00    0.00    0.00   24.00     1      5.00      0.00 4105780  112712   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:48        0    434651    2.00   11.00    0.00    5.00   13.00     1     12.00      0.00   10656    3996   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/2 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps2.log 
+22:17:48     1000    434660    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     512   0.01  sleep 1 
+22:17:48     1000    434663    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:49        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:49        0    434296    0.00    1.00    0.00    0.00    1.00     0     87.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:49     1000    434444    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:49     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:49     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:49     1000    434456    2.00    1.00    0.00    0.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:49     1000    434473   11.00   15.00    0.00    0.00   26.00     1     16.00      0.00 4105780  112976   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:49     1000    434666    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    8084     516   0.01  sleep 1 
+22:17:49     1000    434669    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     516   0.01  sleep 1 
+22:17:49        0    434672    0.00    0.00    0.00    0.00    0.00     0    324.00      0.00   10460    3976   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/3 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps3.log 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:50     1000      1404    2.00    0.00    0.00    0.00    2.00     0      5.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:50     1000    434444    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:50     1000    434445    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:50     1000    434446    0.00    0.00    0.00    0.00    0.00     1     74.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:50     1000    434456    1.00    1.00    0.00    1.00    2.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:50     1000    434473   11.00   14.00    0.00    0.00   25.00     1      2.00      0.00 4105780  112976   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:50     1000    434675    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:50     1000    434678    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:51        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:51     1000    434444    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:51     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:51     1000    434446    0.00    1.00    0.00    0.00    1.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:51     1000    434456    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:51     1000    434473   10.00   12.00    0.00    0.00   22.00     1      3.00      0.00 4105780  112976   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:51        0    434672    2.00   13.00    0.00    2.00   15.00     1    257.00      0.00   11580    6668   0.11  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/3 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps3.log 
+22:17:51     1000    434681    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:51     1000    434684    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:52        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:52        0    432607    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kworker/u4:1-writeback
+22:17:52        0    434296    0.00    0.00    0.00    0.00    0.00     0     85.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:52     1000    434444    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:52     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:52     1000    434446    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:52     1000    434456    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:52     1000    434473   12.00   25.00    0.00    0.00   37.00     1     15.00      0.00 4105780  112976   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:52     1000    434687    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:52     1000    434690    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+22:17:52        0    434693    0.00    0.00    0.00    0.00    0.00     0    325.00      0.00   10460    4084   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/4 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps4.log 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:53        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:53     1000    434444    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:53     1000    434445    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:53     1000    434446    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:53     1000    434456    2.00    1.00    0.00    1.00    3.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:53     1000    434473   10.00   17.00    0.00    0.00   27.00     1      4.00      0.00 4105780  112976   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:53     1000    434696    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:53     1000    434699    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:54        0        14    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  rcu_sched
+22:17:54        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:54     1000    434444    1.00    2.00    0.00    1.00    3.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:54     1000    434445    0.00    1.00    0.00    0.00    1.00     0     79.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:54     1000    434446    0.00    0.00    0.00    0.00    0.00     1     75.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:54     1000    434456    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:54     1000    434473   85.00   16.00    0.00    0.00  101.00     1   7825.00      0.00 4105780  133144   2.20  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:54        0    434693    3.00   13.00    0.00    7.00   16.00     1    413.00      0.00   12244    7520   0.12  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/4 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps4.log 
+22:17:54     1000    434702    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     520   0.01  sleep 1 
+22:17:54     1000    434705    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:55        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:55     1000      1166    0.00    0.00    0.00    0.00    0.00     1      2.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:17:55        0    434296    0.00    0.00    0.00    0.00    0.00     0     87.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:55     1000    434444    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:55     1000    434445    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:55     1000    434446    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:55     1000    434456    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:55     1000    434473   10.00   21.00    0.00    0.00   31.00     1    113.00      0.00 4105780  131064   2.16  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:55     1000    434710    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:55        0    434711    0.00    0.00    0.00    0.00    0.00     1    323.00      0.00   10460    4092   0.07  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/5 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps5.log 
+22:17:55     1000    434714    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:56     1000    434444    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:56     1000    434445    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:56     1000    434446    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:56     1000    434456    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:56     1000    434473   11.00   12.00    0.00    0.00   23.00     1      3.00      0.00 4105780  131064   2.16  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:56     1000    434717    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    8084     516   0.01  sleep 1 
+22:17:56     1000    434720    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:57        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:57     1000    434444    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:57     1000    434445    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:57     1000    434446    0.00    1.00    0.00    0.00    1.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:57     1000    434456    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:57     1000    434473    4.00    8.00    0.00    0.00   12.00     1      1.00      0.00 4105780  131064   2.16  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:57        0    434711    3.00   17.00    0.00    1.00   20.00     1    570.00      0.00   12776    8076   0.13  /home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/5 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps5.log 
+22:17:57     1000    434723    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     576   0.01  sleep 1 
+22:17:57     1000    434726    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:58        0         1    2.00    2.00    0.00    1.00    4.00     0      4.00      0.00  103956   12860   0.21  /lib/systemd/systemd --system --deserialize 36 
+22:17:58      103       571    5.00    2.00    0.00    5.00    7.00     0      0.00      0.00    9904    6400   0.11  /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:17:58        0       574    3.00    1.00    0.00    0.00    4.00     0      0.00      0.00  262824   20432   0.34  /usr/sbin/NetworkManager --no-daemon 
+22:17:58        0       589   11.00   10.00    0.00   12.00   21.00     1      0.00      0.00  235764   12072   0.20  /usr/lib/policykit-1/polkitd --no-debug 
+22:17:58        0       609    1.00    0.00    0.00    2.00    1.00     0      0.00      0.00   17812    8444   0.14  /lib/systemd/systemd-logind 
+22:17:58        0       614    0.00    0.00    0.00    0.00    0.00     0     11.00      0.00  393508   12628   0.21  /usr/lib/udisks2/udisksd 
+22:17:58        0       662    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00  315128   11404   0.19  /usr/sbin/ModemManager 
+22:17:58     1000      1404    0.00    1.00    0.00    0.00    1.00     1     31.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:58     1000      1494    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  673408   29476   0.49  /usr/libexec/evolution-addressbook-factory 
+22:17:58        0      2208    0.00    0.00    0.00    0.00    0.00     1     44.00      0.00   12196    7424   0.12  sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups 
+22:17:58        0      5204    0.00    0.00    0.00    0.00    0.00     1      0.00    149.00  143644   96740   1.60  /lib/systemd/systemd-journald 
+22:17:58        0    434296    0.00    2.00    0.00    1.00    2.00     1   1379.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:58     1000    434444    1.00    2.00    0.00    1.00    3.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:58     1000    434445    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:58     1000    434446    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:58     1000    434456    2.00    4.00    0.00    7.00    6.00     0     11.00      0.00   20440   11636   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:58     1000    434473    2.00    0.00    0.00    0.00    2.00     1     17.00      0.00 4105780  131064   2.16  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r90_3/workload.properties -threads 4 -s -target 2000 
+22:17:58     1000    434739    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:58     1000    434745    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+22:17:58        0    434837    1.00    1.00    0.00    1.00    2.00     1    741.00      0.00   13868    8960   0.15  sshd: student [priv] 
+22:17:58        0    434849    0.00    0.00    0.00    0.00    0.00     1     65.00      0.00    2616     600   0.01  sh -c /usr/bin/env -i PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin run-parts --lsbsysinit /etc/update-motd.d > /run/motd.dynamic.new 
+22:17:58        0    434850    0.00    0.00    0.00    0.00    0.00     1    178.00      0.00    2504    1444   0.02  run-parts --lsbsysinit /etc/update-motd.d 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:17:59        0         1    3.00    3.00    0.00    7.00    6.00     1      1.00      0.00  103956   12860   0.21  /lib/systemd/systemd --system --deserialize 36 
+22:17:59        0        13    0.00    1.00    0.00    2.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+22:17:59        0        14    0.00    1.00    0.00    4.00    1.00     1      0.00      0.00       0       0   0.00  rcu_sched
+22:17:59        0        22    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:17:59      103       571    7.00    1.00    0.00    3.00    8.00     1      0.00      0.00    9904    6400   0.11  /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:17:59        0       574    5.00    0.00    0.00    1.00    5.00     1      0.00      0.00  262824   20432   0.34  /usr/sbin/NetworkManager --no-daemon 
+22:17:59        0       589   17.00   11.00    0.00   21.00   28.00     0      0.00      0.00  235764   12072   0.20  /usr/lib/policykit-1/polkitd --no-debug 
+22:17:59        0       614    0.00    0.00    0.00    0.00    0.00     0     33.00      0.00  393508   12628   0.21  /usr/lib/udisks2/udisksd 
+22:17:59     1000      1166    0.00    3.00    0.00    5.00    3.00     1     79.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:17:59     1000      1210    3.00    3.00    0.00    5.00    6.00     0      0.00      0.00  313876    9172   0.15  /usr/libexec/gvfs-udisks2-volume-monitor 
+22:17:59     1000      1404    1.00    0.00    0.00    0.00    1.00     1     11.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:17:59     1000      1528    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00  311692    7544   0.12  /usr/libexec/gsd-housekeeping 
+22:17:59        0      2208    0.00    0.00    0.00    0.00    0.00     1      2.00      0.00   12196    7424   0.12  sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups 
+22:17:59        0      5204    0.00    0.00    0.00    1.00    0.00     1      0.00     40.00  143644   96748   1.60  /lib/systemd/systemd-journald 
+22:17:59        0    434296    0.00    2.00    0.00    0.00    2.00     1    739.00      0.00    9500    3408   0.06  bash ./dst_start_server.sh 
+22:17:59     1000    434434    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00    9500    3348   0.06  bash ./trial_run.sh 90 baseline_rp1_r90_3 
+22:17:59     1000    434444    1.00    1.00    0.00    1.00    2.00     0      3.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:17:59     1000    434445    0.00    0.00    0.00    1.00    0.00     0     76.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:59     1000    434446    0.00    0.00    0.00    2.00    0.00     1     74.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:17:59     1000    434456    6.00    5.00    0.00   14.00   11.00     1     14.00      0.00   20696   12080   0.20  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:17:59     1000    434610    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00    9500    3260   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:17:59     1000    434944    0.00    0.00    0.00    1.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:59     1000    434946    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+22:17:59        0    434948    1.00    0.00    0.00    6.00    1.00     0    997.00      0.00 1679236   11448   0.19  /home/student/PCLive/baseline/runc/runc restore -d --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/5 --work-path /var/tmp/pclive_work --tcp-established redis 
+22:17:59        0    434958    0.00    0.00    0.00    0.00    0.00     0    350.00      2.00   10664    5840   0.10  criu swrk 3 
+22:17:59        0    434961    7.00   24.00    0.00    2.00   31.00     1   4575.00      0.00  660808   20456   0.34  criu swrk 3 
+22:17:59        0    434964    0.00    0.00    0.00    0.00    0.00     0    146.00      0.00    3488     972   0.02  dumpe2fs -h /dev/sda5 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:18:00        0        14    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00       0       0   0.00  rcu_sched
+22:18:00        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+22:18:00        0       101    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:1H-kblockd
+22:18:00        0       614    0.00    1.00    0.00    1.00    1.00     0    346.00      0.00  393508   12628   0.21  /usr/lib/udisks2/udisksd 
+22:18:00     1000      1166    1.00    0.00    0.00    1.00    1.00     1     16.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:18:00     1000      1177    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00    9260    6552   0.11  /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:18:00     1000      1262    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00  472428   69132   1.14  /usr/lib/xorg/Xorg vt2 -displayfd 3 -auth /run/user/1000/gdm/Xauthority -background none -noreset -keeptty -verbose 3 
+22:18:00     1000      1404    1.00    0.00    0.00    0.00    1.00     1      3.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+22:18:00        0      5204    0.00    1.00    0.00    0.00    1.00     1      0.00     50.00  143644   96756   1.60  /lib/systemd/systemd-journald 
+22:18:00     1000    434444    0.00    2.00    0.00    0.00    2.00     0      2.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:18:00     1000    434445    0.00    1.00    0.00    1.00    1.00     0     77.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:18:00     1000    434446    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:18:00     1000    434456    4.00   10.00    0.00    2.00   14.00     1      8.00      0.00   20696   12080   0.20  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:18:00        0    434961    3.00   93.00    0.00    5.00   96.00     1 124317.00      0.00  660808  517568   8.53  criu swrk 3 
+22:18:00     1000    434989    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+22:18:00     1000    434992    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+22:18:01        0         1    2.00    1.00    0.00    6.00    3.00     0      0.00      0.00  103956   12860   0.21  /lib/systemd/systemd --system --deserialize 36 
+22:18:01        0       569    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00    9424    2992   0.05  /usr/sbin/cron -f 
+22:18:01      103       571    2.00    1.00    0.00    0.00    3.00     1      0.00      0.00    9904    6400   0.11  /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+22:18:01        0       609    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   17812    8444   0.14  /lib/systemd/systemd-logind 
+22:18:01        0       614    0.00    0.00    0.00    1.00    0.00     0     20.00      0.00  393508   12628   0.21  /usr/lib/udisks2/udisksd 
+22:18:01     1000      1166    1.00    0.00    0.00    4.00    1.00     0      0.00      0.00   20804   11328   0.19  /lib/systemd/systemd --user 
+22:18:01     1000      1210    2.00    1.00    0.00    2.00    3.00     1      0.00      0.00  313876    9172   0.15  /usr/libexec/gvfs-udisks2-volume-monitor 
+22:18:01     1000      1528    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00  311692    7544   0.12  /usr/libexec/gsd-housekeeping 
+22:18:01        0      5204    1.00    1.00    0.00    1.00    2.00     0      0.00    190.00  143644   96796   1.60  /lib/systemd/systemd-journald 
+22:18:01     1000    434444    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9608   0.16  pidstat -u -r -h -l 1 
+22:18:01     1000    434445    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1952   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:18:01     1000    434446    1.00    0.00    0.00    0.00    1.00     1     77.00      0.00    9500    1948   0.03  bash ./monitor.sh start baseline_rp1_r90_3 
+22:18:01     1000    434456    2.00    2.00    0.00    4.00    4.00     1      0.00      0.00   20696   12080   0.20  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/baseline_rp1_r90_3/ping.csv 
+22:18:01     1000    434610    0.00    0.00    0.00    0.00    0.00     0     60.00      0.00    9500    3268   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:18:01        0    434961    2.00   19.00    0.00    4.00   21.00     0  28970.00      0.00  645344  626920  10.34  /usr/bin/redis-server 0.0.0.0:6379                                               
+22:18:01     1000    435004    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+22:18:01     1000    435005    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    8084     580   0.01  sleep 1 
+22:18:01     1000    435006    0.00    0.00    0.00    0.00    0.00     1     71.00      0.00    9500    1768   0.03  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+22:18:01     1000    435007    0.00    0.00    0.00    0.00    0.00     0    348.00      0.00   14624    6284   0.10  ssh -o BatchMode=yes student@10.0.50.3 cat /var/tmp/pclive_results/src_service_up.ts 2>/dev/null 

@@ -1,0 +1,14 @@
+[src] migration_begin = 1796302341.621294755
+[src] predump_1_begin = 1796302341.625218586
+[src] predump_1_end = 1796302344.450926840
+[src] predump_2_begin = 1796302346.488793806
+[src] predump_2_end = 1796302347.240931188
+[src] predump_3_begin = 1796302349.296961743
+[src] predump_3_end = 1796302350.105259265
+[src] predump_4_begin = 1796302352.151259361
+[src] predump_4_end = 1796302352.986916282
+[src] downtime_begin = 1796302355.039838939
+[src] final_dump_end = 1796302356.246928198
+[src] 等待 destination 服務恢復…
+[src] service_up = 1796302356.255060134
+[src] variant=pclive iterations=5 rp=4 downtime=1.215221195s

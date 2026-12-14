@@ -1,0 +1,22 @@
+ts,pid,comm,cpu_pct,rss_kb
+20:26:33,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",12.00,5860
+20:26:34,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",46.00,5860
+20:26:35,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",43.00,5860
+20:26:36,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",31.68,5860
+20:26:36,409496,"runc restore --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/1 --work-path /var/tmp/pclive_work --iterations 5 --rp 1 --tcp-established --auto-dedup redis",0.99,11300
+20:26:36,409505,"criu swrk 3",0.00,5924
+20:26:36,409506,"criu swrk 3",0.99,11264
+20:26:37,409506,"criu swrk 3",58.00,628496
+20:26:38,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",1.00,5860
+20:26:39,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",35.00,5860
+20:26:39,409505,"criu swrk 3",0.00,5924
+20:26:39,409506,"criu swrk 3",8.00,630012
+20:26:42,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",26.00,7192
+20:26:42,409505,"criu swrk 3",0.00,5924
+20:26:42,409506,"criu swrk 3",5.00,630788
+20:26:45,409212,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",31.00,7980
+20:26:45,409505,"criu swrk 3",0.00,5924
+20:26:45,409506,"criu swrk 3",4.00,631652
+20:26:48,409496,"runc restore --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/1 --work-path /var/tmp/pclive_work --iterations 5 --rp 1 --tcp-established --auto-dedup redis",0.00,11580
+20:26:48,409506,"/usr/bin/redis-server 0.0.0.0:6379",4.00,626812
+20:26:49,409506,"/usr/bin/redis-server 0.0.0.0:6379",1.00,626812

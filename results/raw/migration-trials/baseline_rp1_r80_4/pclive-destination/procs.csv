@@ -1,0 +1,17 @@
+ts,pid,comm,cpu_pct,rss_kb
+22:40:07,442261,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log",3.00,4088
+22:40:08,442261,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log",31.00,4088
+22:40:09,442261,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log",34.65,4088
+22:40:10,442261,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log",31.00,4088
+22:40:11,442261,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/1 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps1.log",31.00,4088
+22:40:12,442554,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/2 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps2.log",0.00,4024
+22:40:14,442554,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/2 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps2.log",34.00,4024
+22:40:15,442570,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/3 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps3.log",0.00,3980
+22:40:17,442590,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/4 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps4.log",0.00,3988
+22:40:20,442611,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/5 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps5.log",0.00,3980
+22:40:22,442611,"/home/student/PCLive/baseline/criu/criu/criu page-server -D /mnt/pclive_img/5 --address 0.0.0.0 --port 5050 --auto-dedup -v4 -o /var/tmp/pclive_work/dst_baseline_ps5.log",0.00,3980
+22:40:24,442841,"/home/student/PCLive/baseline/runc/runc restore -d --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/5 --work-path /var/tmp/pclive_work --tcp-established redis",2.00,11716
+22:40:24,442851,"criu swrk 3",1.00,5828
+22:40:24,442852,"criu swrk 3",7.00,6304
+22:40:25,442852,"criu swrk 3",92.08,522224
+22:40:26,442852,"/usr/bin/redis-server 0.0.0.0:6379",14.00,626980

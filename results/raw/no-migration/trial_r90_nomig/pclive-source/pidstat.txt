@@ -1,0 +1,432 @@
+Linux 5.15.0-139-generic (pclive-source) 	11/28/26 	_x86_64_	(2 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:28:56        0         1    0.00    0.98    0.00    0.00    0.98     1      0.00      0.00  169620   13212   0.22  /sbin/init auto noprompt 
+23:28:56        0       787    0.98    0.00    0.00    0.00    0.98     1      0.00      0.00  265040   21872   0.36  /usr/sbin/NetworkManager --no-daemon 
+23:28:56        0       795    2.94    1.96    0.00    1.96    4.90     0      0.00      0.00  239216   12036   0.20  /usr/lib/policykit-1/polkitd --no-debug 
+23:28:56     1000      1854    0.98    0.00    0.00    0.00    0.98     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:28:56     1000     12152    0.00    0.00    0.00    0.00    0.00     1      0.98      0.00    2644     648   0.01  sar -u 1 
+23:28:56     1000     12153    0.00    0.00    0.00    0.00    0.00     1      0.98      0.00    2644     716   0.01  sar -r 1 
+23:28:56     1000     12154    0.00    0.98    0.00    0.00    0.98     1   1640.20      0.00   12648   10460   0.17  pidstat -u -r -h -l 1 
+23:28:56     1000     12155    0.00    0.00    0.00    0.00    0.00     0     78.43      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:28:56     1000     12165    0.00    0.00    0.00    0.00    0.00     1     79.41      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:28:57     1000     12154    0.00    1.00    0.00    0.00    1.00     1    115.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:28:57     1000     12155    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:28:57     1000     12168    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:28:58     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:28:58     1000     12155    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:28:58     1000     12171    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     572   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:28:59     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:28:59     1000     12155    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:28:59     1000     12174    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:00     1000      1780    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00  570340   30704   0.51  /usr/libexec/gsd-color 
+23:29:00     1000      1854    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:29:00        0     10775    1.00    0.00    0.00    0.00    1.00     1      2.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:00     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:00     1000     12155    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:00     1000     12177    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     508   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:01     1000      1995    0.00    0.00    0.00    0.00    0.00     1      4.00      0.00  424168   35832   0.59  update-notifier 
+23:29:01        0      3955    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kworker/0:0-events
+23:29:01        0     10775    6.00   17.00    0.00    0.00   23.00     0     15.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:01     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:01     1000     12155    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:01     1000     12180    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:02        0     10775    2.00   39.00    0.00    2.00   41.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:02     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:02     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:02     1000     12183    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:03        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:03        0     10775    3.00   42.00    0.00    1.00   45.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:03     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:03     1000     12155    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:04     1000      1657    1.00    0.00    0.00    0.00    1.00     0      5.00      0.00 3740740  244636   4.06  /usr/bin/gnome-shell 
+23:29:04        0     10775    0.00   28.00    0.00    0.00   28.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:04     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:04     1000     12155    0.00    0.00    0.00    0.00    0.00     0     20.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:05        0     10775    1.00   40.00    0.00    0.00   41.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:05     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:05     1000     12155    0.00    0.00    0.00    0.00    0.00     0     59.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:05     1000     12189    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     520   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:06        0       743    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  239520    7624   0.13  /usr/bin/vmtoolsd 
+23:29:06        0     10775    5.00   34.00    0.00    1.00   39.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:06     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:06     1000     12155    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:06     1000     12192    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:07        0     10775    6.00   37.00    0.00    0.00   43.00     0      1.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:07     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:07     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:07     1000     12195    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:08        0     10775    4.00   40.00    0.00    1.00   44.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:08     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:08     1000     12155    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:08     1000     12198    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:09        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:09        0     10775    4.00   36.00    0.00    1.00   40.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:09        0     11934    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:2-events
+23:29:09     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:09     1000     12155    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:09     1000     12201    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:10        0     10775    6.00   36.00    0.00    0.00   42.00     0      0.00      0.00  205324  164676   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:10     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:10     1000     12155    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:10     1000     12204    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:11        0      7763    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:11        0     10775    3.00   37.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:11     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:11     1000     12155    1.00    0.00    0.00    0.00    1.00     0     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:11     1000     12207    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:12        0     10775    1.00   41.00    0.00    0.00   42.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:12     1000     12155    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:12     1000     12210    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:13     1000      1854    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:29:13        0     10775    4.00   36.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:13     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:13     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:13     1000     12213    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:14        0     10775    2.00   31.00    0.00    0.00   33.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:14     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:14     1000     12155    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:14     1000     12216    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:15        0     10775    1.00   39.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:15     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:15     1000     12155    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:15     1000     12219    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:16        0        13    0.00    0.99    0.00    0.00    0.99     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:16        0      3710    0.00    0.99    0.00    0.00    0.99     0      0.00      0.00       0       0   0.00  kworker/u256:1-events_freezable_power_
+23:29:16        0     10775    4.95   36.63    0.00    2.97   41.58     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:16     1000     12154    0.00    1.98    0.00    0.00    1.98     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:16     1000     12155    0.00    0.00    0.00    0.00    0.00     0     82.18      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:16     1000     12222    0.00    0.00    0.00    0.00    0.00     1     82.18      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:17        0     10775    0.00   41.00    0.00    2.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:17     1000     12154    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:17     1000     12155    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:17     1000     12225    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:18        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:18        0        14    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00       0       0   0.00  rcu_sched
+23:29:18        0     10775    4.00   36.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:18     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:18     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:18     1000     12228    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:19        0     10775    6.00   34.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:19     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:19     1000     12155    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:19     1000     12231    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:20        0       743    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00  239520    7624   0.13  /usr/bin/vmtoolsd 
+23:29:20        0     10775    1.00   40.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:20     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:20     1000     12234    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:21        0     10775    5.00   34.00    0.00    1.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:21     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:21     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:21     1000     12237    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:22        0     10775    2.00   40.00    0.00    1.00   42.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:22     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:22     1000     12240    0.00    0.00    0.00    0.00    0.00     1     84.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:23        0     10775    3.00   37.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:23     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:23     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:23     1000     12243    0.00    0.00    0.00    0.00    0.00     0     84.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:24        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:24        0       743    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00  239520    7624   0.13  /usr/bin/vmtoolsd 
+23:29:24        0      7763    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:24        0     10775    2.00   37.00    0.00    0.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:24     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:24     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:24     1000     12246    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:25        0       811    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00  875332   43624   0.72  /usr/lib/snapd/snapd 
+23:29:25     1000      1854    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:29:25        0     10775    2.00   38.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:25     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:25     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:25     1000     12249    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:26        0     10775    2.00   39.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:26     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:26     1000     12155    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:26     1000     12252    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:27        0        91    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kworker/0:1H-kblockd
+23:29:27        0       775    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  241904    9244   0.15  /usr/lib/accountsservice/accounts-daemon 
+23:29:27        0     10775    6.00   33.00    0.00    0.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:27     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:27     1000     12155    1.00    0.00    0.00    0.00    1.00     1     84.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:27     1000     12255    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:28        0     10775    0.00   40.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:28     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:28     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:28     1000     12258    0.00    0.00    0.00    0.00    0.00     1     84.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:29        0     10775    0.00   40.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:29     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:29     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:29     1000     12261    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:30        0      7763    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:30        0     10775    0.00   41.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:30     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:30     1000     12155    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:30     1000     12264    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:31        0      7763    1.00    0.00    0.00    0.00    1.00     0      2.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:31        0     10775    3.00   38.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:31     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:31     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:31     1000     12267    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:32        0     10775    0.00   40.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:32     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:32     1000     12155    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:32     1000     12270    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:33        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:33        0      7763    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:33        0     10775    0.00   39.00    0.00    1.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:33     1000     12154    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:33     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:33     1000     12273    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:34        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+23:29:34        0     10775    0.00   40.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:34     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:34     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:34     1000     12276    0.00    0.00    0.00    0.00    0.00     1     84.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:35        0     10775    0.00   40.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:35     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:35     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:35     1000     12279    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:36      111       987    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  152936    2964   0.05  /usr/libexec/rtkit-daemon 
+23:29:36        0      7763    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:36        0     10775    0.00   41.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:36     1000     12154    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:36     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:36     1000     12282    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     520   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:37        0     10775    0.00   42.00    0.00    1.00   42.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:37     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:37     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:37     1000     12285    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:38     1000      1854    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:29:38        0     10775    2.00   39.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:38     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:38     1000     12155    0.00    0.00    0.00    0.00    0.00     1     84.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:38     1000     12288    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:39        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:39        0       743    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  239520    7624   0.13  /usr/bin/vmtoolsd 
+23:29:39        0     10775    1.00   39.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:39     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:39     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:39     1000     12291    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     520   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:40        0     10775    0.00   40.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:40     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:40     1000     12155    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:40     1000     12294    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:41        0     10775    0.00   40.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:41     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:41     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:41     1000     12297    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:42        0     10775    7.00   34.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:42     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:42     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:42     1000     12158    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00    4096    2304   0.04  sadc 1 -Z -S A_NULL A_CPU 
+23:29:42     1000     12300    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:43        0     10775    2.00   39.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:43     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:43     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:43     1000     12303    0.00    0.00    0.00    0.00    0.00     1     84.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:44        0     10775    1.00   40.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:44     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:44     1000     12155    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:44     1000     12306    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:45        0     10775    2.00   38.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:45     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:45     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:45     1000     12309    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:46        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:46        0     10775    2.00   38.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:46     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:46     1000     12155    1.00    0.00    0.00    0.00    1.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:46     1000     12312    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:47        0        14    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  rcu_sched
+23:29:47        0     10775    4.00   36.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:47     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:47     1000     12155    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:47     1000     12315    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:48        0     10775    1.00   38.00    0.00    0.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:48     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:48     1000     12155    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:48     1000     12318    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:49        0       364    0.00    0.00    0.00    0.00    0.00     0      0.00     14.00   68996   17688   0.29  /lib/systemd/systemd-journald 
+23:29:49        0     10775    5.00   36.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:49     1000     12154    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:49     1000     12155    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:49     1000     12321    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:50        0     10775    1.00   39.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:50     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:50     1000     12155    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:50     1000     12324    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:51     1000      1854    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  143380   40804   0.68  /usr/bin/vmtoolsd -n vmusr --blockFd 3 
+23:29:51        0     10775    3.00   38.00    0.00    1.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:51     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:51     1000     12155    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:51     1000     12327    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:52        0      7763    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00 1874872   47016   0.78  /usr/bin/containerd 
+23:29:52        0     10775    2.00   38.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:52        0     11934    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:2-events
+23:29:52     1000     12154    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:52     1000     12155    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:52     1000     12330    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:53        0       743    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00  239520    7624   0.13  /usr/bin/vmtoolsd 
+23:29:53        0     10775    4.00   36.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:53     1000     12154    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:53     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:53     1000     12333    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:54        0     10775    4.00   37.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:54     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:54     1000     12155    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:54     1000     12336    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:55        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:29:55        0     10775    2.00   38.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:55     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:55     1000     12155    0.00    0.00    0.00    0.00    0.00     0     85.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:55     1000     12339    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:56        0     10775    3.00   38.00    0.00    0.00   41.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:56     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:56     1000     12155    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:56     1000     12342    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:57        0     10775    1.00   39.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:57     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:57     1000     12155    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:57     1000     12345    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:58        0     10775    1.00   39.00    0.00    0.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:58     1000     12154    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:58     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:58     1000     12348    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     572   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:29:59        0     10775    7.00   33.00    0.00    1.00   40.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:29:59     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:29:59     1000     12155    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:29:59     1000     12351    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+23:30:00        0        13    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  ksoftirqd/0
+23:30:00     1000      1780    0.00    0.00    0.00    0.00    0.00     0      2.00      0.00  570340   30704   0.51  /usr/libexec/gsd-color 
+23:30:00        0     10775    4.00   35.00    0.00    2.00   39.00     0      0.00      0.00  205324  164644   2.73  /usr/local/bin/redis-server 0.0.0.0:6379                                                                                                               
+23:30:00     1000     12154    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   12648   10988   0.18  pidstat -u -r -h -l 1 
+23:30:00     1000     12155    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1964   0.03  bash ./monitor.sh start trial_r90_nomig 
+23:30:00     1000     12354    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     512   0.01  sleep 1 

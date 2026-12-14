@@ -1,0 +1,83 @@
+[ycsb_trial 05:34:04] 切換 baseline、RP=1
+[ycsb_trial 05:34:07] YCSB load RECORDS=400000
+[2026-12-03 05:34:07.645] YCSB load  records=400000 read:update=90:10 -> /home/student/pclive-results/demo_baseline_load
+[OVERALL], RunTime(ms), 110013
+[OVERALL], Throughput(ops/sec), 3635.9339350804
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1094.7535825
+[INSERT], 99thPercentileLatency(us), 2915
+dbsize 400002 expected 400000
+[ycsb_trial 05:35:57] trial：read=90% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 05:35:57.902] monitor started on pclive-destination -> /home/student/pclive-results/demo_baseline/pclive-destination
+[2026-12-03 05:35:57.929] YCSB run  records=400000 read:update=90:10 -> /home/student/pclive-results/demo_baseline
+[OVERALL], RunTime(ms), 90019
+[OVERALL], Throughput(ops/sec), 1998.4336640042657
+[READ], Operations, 161833
+[READ], AverageLatency(us), 514.2639202140479
+[READ], 99thPercentileLatency(us), 2253
+[UPDATE], Operations, 18064
+[UPDATE], AverageLatency(us), 539.7406997342781
+[UPDATE], 99thPercentileLatency(us), 2419
+ping log -> /home/student/pclive-results/demo_baseline/ping.csv
+system used MB: min 1083  peak 2341  (samples 192)
+Shmem peak MB : 619
+criu           peak CPU   46.0%  peak RSS    592.3 MB
+runc           peak CPU    1.0%  peak RSS     11.6 MB
+redis-server   peak CPU    3.0%  peak RSS    612.4 MB
+[2026-12-03 05:39:11.239] monitor stopped -> /home/student/pclive-results/demo_baseline/pclive-destination
+{
+  "probes": 16458,
+  "ok": 16332,
+  "failed": 126,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.43,
+  "rtt_ms_p99": 2.112,
+  "outages": [
+    {
+      "start": 1796304970.028512,
+      "end": 1796304970.07925,
+      "ms": 50.7,
+      "recovered": true
+    },
+    {
+      "start": 1796304985.6766021,
+      "end": 1796304985.727392,
+      "ms": 50.8,
+      "recovered": true
+    },
+    {
+      "start": 1796304993.589087,
+      "end": 1796304993.683274,
+      "ms": 94.2,
+      "recovered": true
+    },
+    {
+      "start": 1796305022.0403228,
+      "end": 1796305022.0923219,
+      "ms": 52.0,
+      "recovered": true
+    },
+    {
+      "start": 1796305043.468153,
+      "end": 1796305043.5192761,
+      "ms": 51.1,
+      "recovered": true
+    },
+    {
+[2026-12-03 05:39:11.333] OK -> /home/student/pclive-results/demo_baseline
+[ycsb_trial 05:39:11] destination hello=demo_baseline（預期 demo_baseline）dbsize=400002（至少 400000）
+----EVENTS
+migrate_start 1796304972.905857153
+iter_start 5 1796305147.726228611
+last_byte_received 1796305148.841021914
+restore_end 1796305149.570271285 rc=0
+migrate_end 1796305150.684186590 rc=0
+----SRC
+[src] downtime_begin = 1796305147.726228611
+[src] variant=baseline iterations=5 rp=1 downtime=1.844042674s
+----OUTAGE
+[50.7, 50.8, 94.2, 52.0, 51.1, 201.0, 110.8, 1833.0, 62.0]
+----PCLIVE_OUTAGE
+[427.7, 271.5, 156.6, 243.2, 611.4, 73.4, 111.2, 52.6, 148.4, 70.8]
+[src] variant=pclive iterations=5 rp=1 downtime=.643584978s

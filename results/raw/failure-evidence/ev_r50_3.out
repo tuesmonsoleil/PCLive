@@ -1,0 +1,64 @@
+[ycsb_trial 06:31:37] 切換 pclive、RP=1
+[ycsb_trial 06:31:40] YCSB load RECORDS=400000
+[2026-12-03 06:31:40.944] YCSB load  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_3_load
+[OVERALL], RunTime(ms), 110434
+[OVERALL], Throughput(ops/sec), 3622.072912327725
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1095.85751
+[INSERT], 99thPercentileLatency(us), 2257
+dbsize 400002 expected 400000
+[ycsb_trial 06:33:31] trial：read=50% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 06:33:31.611] monitor started on pclive-destination -> /home/student/pclive-results/ev_r50_3/pclive-destination
+[2026-12-03 06:33:31.635] YCSB run  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_3
+ping log -> /home/student/pclive-results/ev_r50_3/ping.csv
+ts,pid,comm,cpu_pct,rss_kb
+06:33:47,488556,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",9.00,5940
+06:33:48,488556,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",41.00,5940
+system used MB: min 1048  peak 1852  (samples 31)
+Shmem peak MB : 603
+criu           peak CPU   82.0%  peak RSS    616.7 MB
+runc           peak CPU    1.0%  peak RSS     11.4 MB
+redis-server   peak CPU    4.0%  peak RSS    612.2 MB
+[2026-12-03 06:34:03.132] monitor stopped -> /home/student/pclive-results/ev_r50_3/pclive-destination
+{
+  "probes": 2806,
+  "ok": 2794,
+  "failed": 12,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.488,
+  "rtt_ms_p99": 4.659,
+  "outages": [
+    {
+      "start": 1796308414.128674,
+      "end": 1796308414.180167,
+      "ms": 51.5,
+      "recovered": true
+    },
+    {
+      "start": 1796308417.1205509,
+      "end": 1796308417.174792,
+      "ms": 54.2,
+      "recovered": true
+    },
+    {
+      "start": 1796308420.734994,
+      "end": 1796308420.7889018,
+      "ms": 53.9,
+      "recovered": true
+    },
+    {
+      "start": 1796308423.762178,
+      "end": 1796308423.8128362,
+      "ms": 50.7,
+      "recovered": true
+    },
+    {
+      "start": 1796308427.064188,
+      "end": 1796308427.363057,
+      "ms": 298.9,
+      "recovered": true
+    },
+    {
+[2026-12-03 06:34:03.181] OK -> /home/student/pclive-results/ev_r50_3
+[ycsb_trial 06:34:03] destination hello=ev_r50_3（預期 ev_r50_3）dbsize=400002（至少 400000）

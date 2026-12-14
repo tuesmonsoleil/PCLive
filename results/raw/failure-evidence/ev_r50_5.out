@@ -1,0 +1,67 @@
+[ycsb_trial 06:36:29] 切換 pclive、RP=1
+[ycsb_trial 06:36:33] YCSB load RECORDS=400000
+[2026-12-03 06:36:33.019] YCSB load  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_5_load
+[OVERALL], RunTime(ms), 102242
+[OVERALL], Throughput(ops/sec), 3912.286535865887
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1014.5254725
+[INSERT], 99thPercentileLatency(us), 2237
+dbsize 400002 expected 400000
+[ycsb_trial 06:38:15] trial：read=50% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 06:38:15.493] monitor started on pclive-destination -> /home/student/pclive-results/ev_r50_5/pclive-destination
+[2026-12-03 06:38:15.521] YCSB run  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_5
+ping log -> /home/student/pclive-results/ev_r50_5/ping.csv
+ts,pid,comm,cpu_pct,rss_kb
+06:38:31,489540,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",22.00,6044
+06:38:32,489540,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log",42.00,6044
+system used MB: min 1053  peak 1871  (samples 256)
+Shmem peak MB : 619
+criu           peak CPU   54.0%  peak RSS    616.0 MB
+runc           peak CPU    1.0%  peak RSS     11.1 MB
+[2026-12-03 06:42:32.858] monitor stopped -> /home/student/pclive-results/ev_r50_5/pclive-destination
+WARNING: service did not recover before the log ended
+{
+  "probes": 22486,
+  "ok": 3027,
+  "failed": 19459,
+  "never_up": false,
+  "recovered": false,
+  "rtt_ms_median": 0.553,
+  "rtt_ms_p99": 4.85,
+  "outages": [
+    {
+      "start": 1796308700.647434,
+      "end": 1796308700.699826,
+      "ms": 52.4,
+      "recovered": true
+    },
+    {
+      "start": 1796308703.719735,
+      "end": 1796308703.7743552,
+      "ms": 54.6,
+      "recovered": true
+    },
+    {
+      "start": 1796308704.871393,
+      "end": 1796308704.9250872,
+      "ms": 53.7,
+      "recovered": true
+    },
+    {
+      "start": 1796308707.0372329,
+      "end": 1796308707.088002,
+      "ms": 50.8,
+      "recovered": true
+    },
+    {
+      "start": 1796308707.918993,
+      "end": 1796308707.973657,
+      "ms": 54.7,
+      "recovered": true
+    },
+    {
+FAILED: migration rc=124 (see migrate.log)
+FAILED: redis did not recover (ping rc=2)
+[2026-12-03 06:42:32.962] results in /home/student/pclive-results/ev_r50_5
+[ycsb_trial 06:42:32] destination hello=（預期 ev_r50_5）dbsize=（至少 400000）
+Terminated

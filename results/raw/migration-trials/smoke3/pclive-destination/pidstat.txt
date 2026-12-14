@@ -1,0 +1,312 @@
+Linux 5.15.0-139-generic (pclive-destination) 	12/02/26 	_x86_64_	(2 CPU)
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:54        0        22    0.00    0.98    0.00    0.00    0.98     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:18:54     1000     82305    0.00    0.00    0.00    0.00    0.00     1      1.96      0.00    2644     656   0.01  sar -r 1 
+03:18:54     1000     82306    0.98    0.98    0.00    0.98    1.96     1   1448.04      0.00   11460    9172   0.15  pidstat -u -r -h -l 1 
+03:18:54     1000     82307    0.00    0.00    0.00    0.00    0.00     0     74.51      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:54     1000     82309    0.00    0.00    0.00    0.00    0.00     0     71.57      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:54     1000     82315    0.00    0.00    0.00    0.00    0.00     1    127.45      0.00    4100    2276   0.04  sadc 1 -Z -S A_NULL A_MEMORY 
+03:18:54     1000     82316    1.96    1.96    0.00    1.96    3.92     1   1558.82      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:54     1000     82317    0.00    0.00    0.00    0.00    0.00     0    471.57      0.00    9500    3336   0.06  bash ./run_ycsb.sh run 90 smoke3 
+03:18:54     1000     82318    0.00    0.00    0.00    0.00    0.00     0     85.29      0.00    8084     516   0.01  sleep 15 
+03:18:54     1000     82335   65.69   34.31    0.00    0.00  100.00     1   8323.53      7.84 4105780   55800   0.92  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:55     1000     82306    1.00    1.00    0.00    0.00    2.00     1    118.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:18:55     1000     82307    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:55     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:55     1000     82335   32.00   31.00    0.00    0.00   63.00     1   3880.00      0.00 4105780   67932   1.12  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:18:55     1000     82365    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:56     1000     82306    0.00    1.00    0.00    1.00    1.00     0      6.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:18:56     1000     82307    0.00    0.00    0.00    0.00    0.00     0     20.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:56     1000     82309    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:56     1000     82316    1.00    1.00    0.00    1.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:56     1000     82335   11.00   25.00    0.00    0.00   36.00     1   1757.00      0.00 4105780   75060   1.24  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:18:56     1000     82371    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:57        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:18:57        0     81494    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kworker/0:1-events
+03:18:57     1000     82306    0.00    1.00    0.00    0.00    1.00     0      2.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:18:57     1000     82307    0.00    0.00    0.00    0.00    0.00     0     57.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:57     1000     82309    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:57     1000     82316    1.00    1.00    0.00    1.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:57     1000     82335   82.00   31.00    0.00    0.00  113.00     1   3158.00      0.00 4105780   84460   1.39  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:18:57     1000     82374    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     576   0.01  sleep 1 
+03:18:57     1000     82377    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:58     1000     82306    0.00    1.00    0.00    0.00    1.00     0      1.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:18:58     1000     82307    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:58     1000     82309    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:58     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:58     1000     82335   10.00   25.00    0.00    0.00   35.00     1     13.00      0.00 4105780   84460   1.39  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:18:58     1000     82380    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     516   0.01  sleep 1 
+03:18:58     1000     82383    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:18:59        0        22    0.00    0.99    0.00    0.00    0.99     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:18:59     1000     82306    0.00    0.99    0.00    0.00    0.99     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:18:59     1000     82307    0.00    0.00    0.00    0.00    0.00     1     77.23      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:59     1000     82309    0.00    0.00    0.00    0.00    0.00     0     78.22      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:18:59     1000     82316    0.99    0.99    0.00    0.99    1.98     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:18:59     1000     82335   10.89   19.80    0.00    0.00   30.69     1    883.17      0.00 4105780   81960   1.35  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:18:59     1000     82386    0.00    0.00    0.00    0.00    0.00     0     81.19      0.00    8084     580   0.01  sleep 1 
+03:18:59     1000     82389    0.00    0.00    0.00    0.00    0.00     0     81.19      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:00     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:00     1000     82307    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:00     1000     82309    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:00     1000     82316    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:00     1000     82335   10.00   19.00    0.00    0.00   29.00     1   1603.00      0.00 4105780   88296   1.46  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:00     1000     82392    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     576   0.01  sleep 1 
+03:19:00     1000     82395    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:01        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:01        0     82066    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  kworker/1:1-events
+03:19:01     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:01     1000     82307    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:01     1000     82309    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:01     1000     82335   10.00   20.00    0.00    0.00   30.00     1   1701.00      0.00 4105780   95160   1.57  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:01     1000     82398    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     516   0.01  sleep 1 
+03:19:01     1000     82401    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:02     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:02     1000     82307    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:02     1000     82309    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:02     1000     82316    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:02     1000     82335    3.00   21.00    0.00    0.00   24.00     1      1.00      0.00 4105780   95160   1.57  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:02     1000     82404    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     512   0.01  sleep 1 
+03:19:02     1000     82407    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     520   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:03     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:03     1000     82307    0.00    0.00    0.00    0.00    0.00     1     76.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:03     1000     82309    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:03     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:03     1000     82335    8.00   16.00    0.00    0.00   24.00     1      8.00      0.00 4105780   88668   1.46  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:03     1000     82410    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     576   0.01  sleep 1 
+03:19:03     1000     82413    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:04        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:04     1000     82306    0.00    2.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:04     1000     82307    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:04     1000     82309    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:04     1000     82316    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:04     1000     82335    6.00   16.00    0.00    0.00   22.00     1    150.00      0.00 4105780   88932   1.47  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:04     1000     82416    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     576   0.01  sleep 1 
+03:19:04     1000     82419    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:05     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:05     1000     82307    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:05     1000     82309    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:05     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:05     1000     82335    7.00   18.00    0.00    0.00   25.00     1      3.00      0.00 4105780   88932   1.47  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:05     1000     82422    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+03:19:05     1000     82425    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:06        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:06     1000     82307    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:06     1000     82309    0.00    0.00    0.00    0.00    0.00     0     77.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:06     1000     82316    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:06     1000     82335    5.00   18.00    0.00    0.00   23.00     1     32.00      0.00 4105780   89196   1.47  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:06     1000     82428    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+03:19:06     1000     82431    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:07        0        14    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  rcu_sched
+03:19:07     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:07     1000     82307    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:07     1000     82309    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:07     1000     82316    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:07     1000     82335    8.00   19.00    0.00    0.00   27.00     1   1254.00      0.00 4105780   94472   1.56  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:07     1000     82434    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     576   0.01  sleep 1 
+03:19:07     1000     82437    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:08     1000     82296    0.00    0.00    0.00    0.00    0.00     0     55.00      0.00    9500    3396   0.06  bash ./trial_run.sh 90 smoke3 
+03:19:08     1000     82306    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:08     1000     82307    0.00    1.00    0.00    0.00    1.00     1     82.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:08     1000     82309    0.00    0.00    0.00    0.00    0.00     0     76.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:08     1000     82316    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:08     1000     82335    5.00   20.00    0.00    0.00   25.00     1   1602.00      0.00 4105780  101072   1.67  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:08     1000     82440    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     576   0.01  sleep 1 
+03:19:08     1000     82443    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     576   0.01  sleep 1 
+03:19:08     1000     82446    0.00    0.00    0.00    0.00    0.00     1    442.00      0.00    9500    3300   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:09        0        22    0.00    4.00    0.00    0.00    4.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:09        0     82238    0.00    5.00    0.00    2.00    5.00     1     20.00      0.00   10728    5984   0.10  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:09     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:09     1000     82307    0.00    0.00    0.00    0.00    0.00     1     74.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:09     1000     82309    0.00    0.00    0.00    0.00    0.00     1     75.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:09     1000     82316    1.00    0.00    0.00    0.00    1.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:09     1000     82335    8.00   23.00    0.00    0.00   31.00     1   1622.00      0.00 4105780  107144   1.77  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:09     1000     82446    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00    9500    3300   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+03:19:09     1000     82452    0.00    0.00    0.00    0.00    0.00     1     73.00      0.00    9500    1864   0.03  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+03:19:09     1000     82453    0.00    1.00    0.00    0.00    1.00     1    351.00      0.00   14624    6308   0.10  ssh -o BatchMode=yes student@10.0.50.3 cd ~/b_scripts && sudo rm -f /var/tmp/pclive_results/*.ts && sudo ./src_migrate.sh 
+03:19:09     1000     82456    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     576   0.01  sleep 1 
+03:19:09     1000     82459    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:10        0         1    1.00    1.00    0.00    4.00    2.00     0    103.00      0.00  103976   12864   0.21  /lib/systemd/systemd --system --deserialize 36 
+03:19:10        0        22    0.00    7.00    0.00    1.00    7.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:10      103       571    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00    9904    6400   0.11  /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+03:19:10        0       609    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   17812    8444   0.14  /lib/systemd/systemd-logind 
+03:19:10        0       614    0.00    0.00    0.00    1.00    0.00     1    393.00      0.00  393508   12620   0.21  /usr/lib/udisks2/udisksd 
+03:19:10     1000      1166    1.00    1.00    0.00    5.00    2.00     1      0.00      0.00   20804   11296   0.19  /lib/systemd/systemd --user 
+03:19:10     1000      1210    3.00    2.00    0.00    6.00    5.00     1      0.00      0.00  313876    9172   0.15  /usr/libexec/gvfs-udisks2-volume-monitor 
+03:19:10     1000      1404    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00 4204608  351416   5.79  /usr/bin/gnome-shell 
+03:19:10     1000      1514    1.00    0.00    0.00    1.00    1.00     0      0.00      0.00  313840    8024   0.13  /usr/libexec/gvfsd-trash --spawner :1.3 /org/gtk/gvfs/exec_spaw/0 
+03:19:10     1000      1528    1.00    0.00    0.00    1.00    1.00     0      0.00      0.00  311692    7532   0.12  /usr/libexec/gsd-housekeeping 
+03:19:10        0      5204    0.00    0.00    0.00    0.00    0.00     1      0.00     86.00  108324   69900   1.15  /lib/systemd/systemd-journald 
+03:19:10        0     82238    1.00   38.00    0.00    7.00   39.00     1     23.00      0.00   10728    5984   0.10  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:10     1000     82306    0.00    1.00    0.00    0.00    1.00     0      2.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:10     1000     82307    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:10     1000     82309    0.00    1.00    0.00    0.00    1.00     1     80.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:10     1000     82316    1.00    1.00    0.00    4.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:10     1000     82335    8.00   21.00    0.00    0.00   29.00     1    796.00      0.00 4105780  110308   1.82  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:10     1000     82446    0.00    0.00    0.00    0.00    0.00     1      1.00      0.00    9500    3300   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+03:19:10     1000     82464    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     576   0.01  sleep 1 
+03:19:10     1000     82465    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     584   0.01  sleep 1 
+03:19:10        0     82466    0.00    1.00    0.00    0.00    1.00     0   1022.00      0.00 1826696   11116   0.18  runc restore --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/1 --work-path /var/tmp/pclive_work --iterations 5 --rp 1 --tcp-established --auto-dedup redis 
+03:19:10        0     82476    0.00    0.00    0.00    2.00    0.00     1    340.00      6.00 1059312    5812   0.10  criu swrk 3 
+03:19:10        0     82477    0.00    9.00    0.00    2.00    9.00     1  28494.00      5.00 1237184  115944   1.91  criu swrk 3 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:11     1000     82306    0.00    1.00    0.00    0.00    1.00     0      5.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:11     1000     82307    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:11     1000     82309    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:11     1000     82316    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:11     1000     82335   11.00   15.00    0.00    0.00   26.00     1      5.00      0.00 4105780  110308   1.82  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:11        0     82477    0.00    6.00    0.00    2.00    6.00     1  11197.00      0.00 1237184  160824   2.65  criu swrk 3 
+03:19:11     1000     82505    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+03:19:11     1000     82508    0.00    0.00    0.00    0.00    0.00     0     83.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:12        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:12        0     82238    0.00    0.00    0.00    0.00    0.00     1     23.00      0.00   10728    5984   0.10  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:12     1000     82306    1.00    0.00    0.00    0.00    1.00     0      3.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:12     1000     82307    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:12     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:12     1000     82316    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:12     1000     82335    7.00   16.00    0.00    0.00   23.00     1      5.00      0.00 4105780  110308   1.82  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:12     1000     82511    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     576   0.01  sleep 1 
+03:19:12     1000     82514    0.00    0.00    0.00    0.00    0.00     0     84.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:13        0        22    0.00    3.00    0.00    0.00    3.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:13        0     82238    0.00    9.00    0.00    4.00    9.00     0     11.00      0.00   10728    5984   0.10  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:13     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:13     1000     82307    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:13     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:13     1000     82316    0.00    1.00    0.00    2.00    1.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:13     1000     82335    2.00   22.00    0.00    0.00   24.00     1      0.00      0.00 4105780  110308   1.82  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:13        0     82476    0.00    0.00    0.00    0.00    0.00     1     17.00      3.00 1059312    5812   0.10  criu swrk 3 
+03:19:13        0     82477    0.00    2.00    0.00    0.00    2.00     1    125.00      2.00 1237560  161388   2.66  criu swrk 3 
+03:19:13     1000     82517    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     512   0.01  sleep 1 
+03:19:13     1000     82520    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     576   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:14        0       574    1.00    0.00    0.00    0.00    1.00     1      0.00      0.00  262824   20432   0.34  /usr/sbin/NetworkManager --no-daemon 
+03:19:14     1000     82307    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:14     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:14     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:14     1000     82335    2.00   19.00    0.00    0.00   21.00     1      0.00      0.00 4105780  110308   1.82  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:14     1000     82523    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+03:19:14     1000     82526    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     512   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:15        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:15        0     82238    1.00   10.00    0.00    1.00   11.00     1     93.00      0.00   11124    6396   0.11  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:15     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:15     1000     82307    0.00    0.00    0.00    0.00    0.00     1     79.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:15     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:15     1000     82316    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:15     1000     82335    2.00   17.00    0.00    0.00   19.00     1    149.00      0.00 4105780  111100   1.83  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:15     1000     82529    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     516   0.01  sleep 1 
+03:19:15     1000     82532    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:16        0        31    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  kcompactd0
+03:19:16     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:16     1000     82307    0.00    1.00    0.00    0.00    1.00     0     82.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:16     1000     82309    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:16     1000     82316    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:16     1000     82335    5.00   15.00    0.00    0.00   20.00     1      0.00      0.00 4105780  111100   1.83  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:16        0     82476    0.00    0.00    0.00    0.00    0.00     1      1.00      3.00 1059312    5812   0.10  criu swrk 3 
+03:19:16        0     82477    1.00    1.00    0.00    0.00    2.00     1     77.00      2.00 1237824  161640   2.67  criu swrk 3 
+03:19:16     1000     82535    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     516   0.01  sleep 1 
+03:19:16     1000     82538    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:17        0        14    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00       0       0   0.00  rcu_sched
+03:19:17        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:17     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:17     1000     82307    0.00    0.00    0.00    0.00    0.00     0     78.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:17     1000     82309    0.00    0.00    0.00    0.00    0.00     1     74.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:17     1000     82316    0.00    1.00    0.00    1.00    1.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:17     1000     82335    4.00   18.00    0.00    0.00   22.00     1      3.00      0.00 4105780  111100   1.83  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:17     1000     82542    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+03:19:17     1000     82544    0.00    0.00    0.00    0.00    0.00     1     82.00      0.00    8084     516   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:18        0        22    0.00    2.00    0.00    0.00    2.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:18        0     82238    1.00    8.00    0.00    1.00    9.00     0     76.00      0.00   11388    6660   0.11  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:18     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:18     1000     82307    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:18     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:18     1000     82316    0.00    2.00    0.00    2.00    2.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:18     1000     82335    3.00   17.00    0.00    0.00   20.00     1    424.00      0.00 4105780  112948   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:18        0     82476    0.00    0.00    0.00    0.00    0.00     1      1.00      3.00 1059312    6112   0.10  criu swrk 3 
+03:19:18        0     82477    0.00    1.00    0.00    0.00    1.00     1     79.00      2.00 1238232  161896   2.67  criu swrk 3 
+03:19:18     1000     82548    0.00    0.00    0.00    0.00    0.00     0     84.00      0.00    8084     584   0.01  sleep 1 
+03:19:18     1000     82550    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:19     1000     82307    0.00    0.00    0.00    0.00    0.00     0     75.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:19     1000     82309    0.00    0.00    0.00    0.00    0.00     1     75.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:19     1000     82316    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:19     1000     82335    8.00   17.00    0.00    0.00   25.00     1      5.00      0.00 4105780  112948   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:19     1000     82555    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     516   0.01  sleep 1 
+03:19:19     1000     82556    0.00    0.00    0.00    0.00    0.00     0     82.00      0.00    8084     584   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:20        0        22    0.00    1.00    0.00    0.00    1.00     1      0.00      0.00       0       0   0.00  ksoftirqd/1
+03:19:20        0     82238    1.00    5.00    0.00    0.00    6.00     1     79.00      0.00   11788    6924   0.11  /home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/tmp/pclive_work/dst_pclive.log 
+03:19:20     1000     82306    1.00    1.00    0.00    0.00    2.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:20     1000     82307    0.00    0.00    0.00    0.00    0.00     0     79.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:20     1000     82309    0.00    0.00    0.00    0.00    0.00     1     78.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:20     1000     82316    1.00    1.00    0.00    0.00    2.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:20     1000     82335    6.00   17.00    0.00    0.00   23.00     1      5.00      0.00 4105780  112948   1.86  java -cp /home/student/ycsb-redis-binding-0.17.0/conf:/home/student/ycsb-redis-binding-0.17.0/lib/*:/home/student/ycsb-redis-binding-0.17.0/redis-binding/lib/* site.ycsb.Client -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/smoke3/workload.properties -threads 4 -s -target 2000 
+03:19:20     1000     82561    0.00    0.00    0.00    0.00    0.00     1     80.00      0.00    8084     516   0.01  sleep 1 
+03:19:20     1000     82562    0.00    0.00    0.00    0.00    0.00     0     81.00      0.00    8084     580   0.01  sleep 1 
+
+# Time        UID       PID    %usr %system  %guest   %wait    %CPU   CPU  minflt/s  majflt/s     VSZ     RSS   %MEM  Command
+03:19:21        0         1    1.00    1.00    0.00    1.00    2.00     0      0.00      0.00  103976   12864   0.21  /lib/systemd/systemd --system --deserialize 36 
+03:19:21      103       571    2.00    0.00    0.00    1.00    2.00     0      0.00      0.00    9904    6400   0.11  /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only 
+03:19:21        0       614    1.00    0.00    0.00    0.00    1.00     1     20.00      0.00  393508   12620   0.21  /usr/lib/udisks2/udisksd 
+03:19:21     1000      1210    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00  313876    9172   0.15  /usr/libexec/gvfs-udisks2-volume-monitor 
+03:19:21     1000      1528    0.00    1.00    0.00    1.00    1.00     0      0.00      0.00  311692    7532   0.12  /usr/libexec/gsd-housekeeping 
+03:19:21        0      5204    0.00    1.00    0.00    0.00    1.00     1      0.00    195.00  108324   69932   1.15  /lib/systemd/systemd-journald 
+03:19:21     1000     82296    0.00    0.00    0.00    0.00    0.00     0      1.00      0.00    9500    3396   0.06  bash ./trial_run.sh 90 smoke3 
+03:19:21     1000     82306    0.00    1.00    0.00    0.00    1.00     0      0.00      0.00   11460    9700   0.16  pidstat -u -r -h -l 1 
+03:19:21     1000     82307    0.00    0.00    0.00    0.00    0.00     0     80.00      0.00    9500    1992   0.03  bash ./monitor.sh start smoke3 
+03:19:21     1000     82309    0.00    0.00    0.00    0.00    0.00     1     77.00      0.00    9500    1988   0.03  bash ./monitor.sh start smoke3 
+03:19:21     1000     82316    1.00    0.00    0.00    1.00    1.00     1      0.00      0.00   20440   11612   0.19  python3 ping_probe.py --host 10.0.50.3,10.0.50.4 --port 6379 --interval-ms 10 --timeout-ms 100 --out /home/student/pclive-results/smoke3/ping.csv 
+03:19:21     1000     82446    0.00    0.00    0.00    0.00    0.00     0     54.00      0.00    9500    3300   0.05  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+03:19:21        0     82466    0.00    0.00    0.00    2.00    0.00     0     63.00      0.00 1826696   11464   0.19  runc restore --bundle /mnt/pclive/rootfs --image-path /mnt/pclive_img/1 --work-path /var/tmp/pclive_work --iterations 5 --rp 1 --tcp-established --auto-dedup redis 
+03:19:21        0     82477    1.00    2.00    0.00    0.00    3.00     1    164.00      3.00  177712  159168   2.62  /usr/bin/redis-server 0.0.0.0:6379                                               
+03:19:21     1000     82567    0.00    0.00    0.00    0.00    0.00     1     81.00      0.00    8084     580   0.01  sleep 1 
+03:19:21     1000     82568    0.00    0.00    0.00    0.00    0.00     1     83.00      0.00    8084     516   0.01  sleep 1 
+03:19:21     1000     82580    0.00    0.00    0.00    0.00    0.00     1     74.00      0.00    9500    1812   0.03  bash /home/student/b_scripts/ycsb_trial.sh --migrate 
+03:19:21     1000     82581    0.00    0.00    0.00    0.00    0.00     1    352.00      0.00   14624    6364   0.10  ssh -o BatchMode=yes student@10.0.50.3 cat /var/tmp/pclive_results/src_service_up.ts 2>/dev/null 

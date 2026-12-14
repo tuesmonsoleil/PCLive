@@ -1,0 +1,18 @@
+{
+  "probes": 5915,
+  "ok": 5891,
+  "failed": 24,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.384,
+  "rtt_ms_p99": 1.16,
+  "outages": [
+    {
+      "start": 1795937665.074297,
+      "end": 1795937666.358741,
+      "ms": 1284.4,
+      "recovered": true
+    }
+  ],
+  "max_outage_ms": 1284.4
+}

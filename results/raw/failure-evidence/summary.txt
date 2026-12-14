@@ -1,0 +1,11 @@
+ev_r50_1 OK
+ev_r50_2 OK
+ev_r50_3 OK
+ev_r50_4 OK
+ev_r50_5 FAILED: migration rc=124 (see migrate.log)
+FAILED: redis did not recover (ping rc=2)
+FAILED: hello 不符
+ev_r50_6 FAILED: migration rc=124 (see migrate.log)
+FAILED: redis did not recover (ping rc=2)
+FAILED: hello 不符
+ev_r50_7 

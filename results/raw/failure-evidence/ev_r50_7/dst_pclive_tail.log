@@ -1,0 +1,300 @@
+(277.103582 page-xfer: Adding 7fd9789d1000/1
+(277.103832 page-xfer: Adding 7fd9789d2000/65
+(277.103837 page-xfer: Checking 0x7fd9789d2000/266240 hole
+(277.103839 page-xfer: 	Found 7fd9789d1000/49152
+(277.103840 page-xfer: 		continue on 7fd9789dd000
+(277.103842 page-xfer: 	Found 7fd9789dd000/4096
+(277.103843 page-xfer: 		continue on 7fd9789de000
+(277.103844 page-xfer: 	Found 7fd9789de000/106496
+(277.103846 page-xfer: 		continue on 7fd9789f8000
+(277.103847 page-xfer: 	Found 7fd9789f8000/4096
+(277.103848 page-xfer: 		continue on 7fd9789f9000
+(277.103849 page-xfer: 	Found 7fd9789f9000/94208
+(277.103851 page-xfer: 		continue on 7fd978a10000
+(277.103852 page-xfer: 	Found 7fd978a10000/4096
+(277.103853 page-xfer: 		continue on 7fd978a11000
+(277.103854 page-xfer: 	Found 7fd978a11000/57344
+(277.103857 page-xfer: Adding 7fd978a13000/1
+(277.104107 page-xfer: Adding 7fd978a14000/8
+(277.104113 page-xfer: Checking 0x7fd978a14000/32768 hole
+(277.104115 page-xfer: 	Found 7fd978a11000/57344
+(277.104117 page-xfer: Adding 7fd978a1c000/1
+(277.104353 page-xfer: Adding 7fd978a1d000/24
+(277.104359 page-xfer: Checking 0x7fd978a1d000/98304 hole
+(277.104361 page-xfer: 	Found 7fd978a11000/57344
+(277.104363 page-xfer: 		continue on 7fd978a1f000
+(277.104364 page-xfer: 	Found 7fd978a1f000/8192
+(277.104366 page-xfer: 		continue on 7fd978a21000
+(277.104367 page-xfer: 	Found 7fd978a21000/4096
+(277.104368 page-xfer: 		continue on 7fd978a22000
+(277.104369 page-xfer: 	Found 7fd978a22000/4096
+(277.104371 page-xfer: 		continue on 7fd978a23000
+(277.104372 page-xfer: 	Found 7fd978a23000/106496
+(277.104375 page-xfer: Adding 7fd978a35000/1
+(277.104633 page-xfer: Adding 7fd978a36000/1
+(277.104639 page-xfer: Checking 0x7fd978a36000/4096 hole
+(277.104641 page-xfer: 	Found 7fd978a23000/106496
+(277.104644 page-xfer: Adding 7fd978a37000/1
+(277.104806 page-xfer: Adding 7fd978a38000/30
+(277.104811 page-xfer: Checking 0x7fd978a38000/122880 hole
+(277.104813 page-xfer: 	Found 7fd978a23000/106496
+(277.104856 page-xfer: 		continue on 7fd978a3d000
+(277.104858 page-xfer: 	Found 7fd978a3d000/4096
+(277.104860 page-xfer: 		continue on 7fd978a3e000
+(277.104861 page-xfer: 	Found 7fd978a3e000/98304
+(277.104864 page-xfer: Adding 7fd978a56000/1
+(277.105153 page-xfer: Adding 7fd978a57000/7
+(277.105159 page-xfer: Checking 0x7fd978a57000/28672 hole
+(277.105161 page-xfer: 	Found 7fd978a57000/28672
+(277.105164 page-xfer: Adding 7fd978a63000/1
+(277.105314 page-xfer: Adding 7fd978a64000/5
+(277.105320 page-xfer: Checking 0x7fd978a64000/20480 hole
+(277.105322 page-xfer: 	Found 7fd978a63000/57344
+(277.105325 page-xfer: Adding 7fd978a69000/2
+(277.105515 page-xfer: Adding 7fd978a6b000/6
+(277.105521 page-xfer: Checking 0x7fd978a6b000/24576 hole
+(277.105523 page-xfer: 	Found 7fd978a63000/57344
+(277.105526 page-xfer: Adding 7fd978a72000/1
+(277.105528 page-xfer: Checking 0x7fd978a72000/4096 hole
+(277.105529 page-xfer: 	Found 7fd978a72000/24576
+(277.105531 page-xfer: Adding 7fd978a73000/4
+(277.105665 page-xfer: Adding 7fd978a77000/1
+(277.105670 page-xfer: Checking 0x7fd978a77000/4096 hole
+(277.105672 page-xfer: 	Found 7fd978a72000/24576
+(277.105675 page-xfer: Adding 7fd978a79000/1
+(277.105676 page-xfer: Checking 0x7fd978a79000/4096 hole
+(277.105678 page-xfer: 	Found 7fd978a79000/8192
+(277.105680 page-xfer: Adding 7fd978a88000/16
+(277.105681 page-xfer: Checking 0x7fd978a88000/65536 hole
+(277.105683 page-xfer: 	Found 7fd978a88000/20480
+(277.105684 page-xfer: 		continue on 7fd978a8d000
+(277.105685 page-xfer: 	Found 7fd978a8d000/45056
+(277.105687 page-xfer: Adding 7fd978a99000/1
+(277.105688 page-xfer: Checking 0x7fd978a99000/4096 hole
+(277.105690 page-xfer: 	Found 7fd978a99000/4096
+(277.105692 page-xfer: Adding 7fd978a9d000/1
+(277.105693 page-xfer: Checking 0x7fd978a9d000/4096 hole
+(277.105694 page-xfer: 	Found 7fd978a9d000/20480
+(277.105696 page-xfer: Adding 7fd978a9e000/2
+(277.105833 page-xfer: Adding 7fd978aa0000/2
+(277.105839 page-xfer: Checking 0x7fd978aa0000/8192 hole
+(277.105841 page-xfer: 	Found 7fd978a9d000/20480
+(277.105844 page-xfer: Adding 7fd978aa4000/5
+(277.105846 page-xfer: Checking 0x7fd978aa4000/20480 hole
+(277.105847 page-xfer: 	Found 7fd978aa4000/8192
+(277.105848 page-xfer: 		continue on 7fd978aa6000
+(277.105850 page-xfer: 	Found 7fd978aa6000/12288
+(277.105893 page-xfer: Adding 7fd978aa9000/1
+(277.105904 page-xfer: Adding 7fd978aaa000/5
+(277.105906 page-xfer: Checking 0x7fd978aaa000/20480 hole
+(277.105907 page-xfer: 	Found 7fd978aaa000/20480
+(277.105909 page-xfer: Adding 7fd978eb1000/1
+(277.105911 page-xfer: Checking 0x7fd978eb1000/4096 hole
+(277.105912 page-xfer: 	Found 7fd978eb1000/4096
+(277.105914 page-xfer: Adding 7fd9792b4000/1
+(277.105915 page-xfer: Checking 0x7fd9792b4000/4096 hole
+(277.105916 page-xfer: 	Found 7fd9792b4000/4096
+(277.105918 page-xfer: Adding 7fd9796b7000/2
+(277.105920 page-xfer: Checking 0x7fd9796b7000/8192 hole
+(277.105921 page-xfer: 	Found 7fd9796b7000/8192
+(277.105923 page-xfer: Adding 7fd9796bc000/9
+(277.105924 page-xfer: Checking 0x7fd9796bc000/36864 hole
+(277.105925 page-xfer: 	Found 7fd9796bc000/8192
+(277.105927 page-xfer: 		continue on 7fd9796be000
+(277.105933 page-xfer: 	Found 7fd9796be000/4096
+(277.105934 page-xfer: 		continue on 7fd9796bf000
+(277.105935 page-xfer: 	Found 7fd9796bf000/24576
+(277.105937 page-xfer: Adding 7fd9796c5000/1
+(277.106197 page-xfer: Adding 7fd9796c6000/5
+(277.106202 page-xfer: Checking 0x7fd9796c6000/20480 hole
+(277.106205 page-xfer: 	Found 7fd9796c6000/4096
+(277.106206 page-xfer: 		continue on 7fd9796c7000
+(277.106208 page-xfer: 	Found 7fd9796c7000/4096
+(277.106209 page-xfer: 		continue on 7fd9796c8000
+(277.106210 page-xfer: 	Found 7fd9796c8000/12288
+(277.106213 page-xfer: Adding 7fd9796ce000/9
+(277.106215 page-xfer: Checking 0x7fd9796ce000/36864 hole
+(277.106216 page-xfer: 	Found 7fd9796ce000/16384
+(277.106217 page-xfer: 		continue on 7fd9796d2000
+(277.106219 page-xfer: 	Found 7fd9796d2000/4096
+(277.106220 page-xfer: 		continue on 7fd9796d3000
+(277.106221 page-xfer: 	Found 7fd9796d3000/16384
+(277.106223 page-xfer: Adding 7fd9796d7000/1
+(277.106549 page-xfer: Adding 7fd9796d8000/1
+(277.106554 page-xfer: Checking 0x7fd9796d8000/4096 hole
+(277.106556 page-xfer: 	Found 7fd9796d8000/4096
+(277.106559 page-xfer: Adding 7fd9796d9000/1
+(277.106732 page-xfer: Adding 7fd9796dc000/1
+(277.106737 page-xfer: Checking 0x7fd9796dc000/4096 hole
+(277.106739 page-xfer: 	Found 7fd9796dc000/4096
+(277.106742 page-xfer: Adding 7fd9796dd000/1
+(277.107025 page-xfer: Adding 7fd9796de000/96
+(277.107030 page-xfer: Checking 0x7fd9796de000/393216 hole
+(277.107032 page-xfer: 	Found 7fd9796de000/393216
+(277.107035 page-xfer: Adding 7fd97973e000/1
+(277.107160 page-xfer: Adding 7fd97973f000/2
+(277.107165 page-xfer: Checking 0x7fd97973f000/8192 hole
+(277.107167 page-xfer: 	Found 7fd97973f000/8192
+(277.107170 page-xfer: Adding 7fd979741000/1
+(277.107353 page-xfer: Adding 7fd979742000/12
+(277.107358 page-xfer: Checking 0x7fd979742000/49152 hole
+(277.107360 page-xfer: 	Found 7fd979742000/49152
+(277.107363 page-xfer: Adding 7fd97974e000/1
+(277.107512 page-xfer: Adding 7fd97974f000/14
+(277.107516 page-xfer: Checking 0x7fd97974f000/57344 hole
+(277.107518 page-xfer: 	Found 7fd97974f000/57344
+(277.107521 page-xfer: Adding 7fd97975d000/1
+(277.107791 page-xfer: Adding 7fd97975e000/16
+(277.107796 page-xfer: Checking 0x7fd97975e000/65536 hole
+(277.107798 page-xfer: 	Found 7fd97975e000/65536
+(277.107801 page-xfer: Adding 7fd97976e000/1
+(277.107995 page-xfer: Adding 7fd97976f000/10
+(277.108000 page-xfer: Checking 0x7fd97976f000/40960 hole
+(277.108002 page-xfer: 	Found 7fd97976f000/40960
+(277.108004 page-xfer: Adding 7fd979779000/1
+(277.108146 page-xfer: Adding 7fd97977b000/32
+(277.108151 page-xfer: Checking 0x7fd97977b000/131072 hole
+(277.108153 page-xfer: 	Found 7fd97977b000/131072
+(277.108156 page-xfer: Adding 7fd97979b000/1
+(277.108266 page-xfer: Adding 7fd97979c000/22
+(277.108270 page-xfer: Checking 0x7fd97979c000/90112 hole
+(277.108272 page-xfer: 	Found 7fd97979c000/90112
+(277.108275 page-xfer: Adding 7fd979b70000/95
+(277.108276 page-xfer: Checking 0x7fd979b70000/389120 hole
+(277.108278 page-xfer: 	Found 7fd979b70000/389120
+(277.108280 page-xfer: Adding 7fd979c47000/14
+(277.108281 page-xfer: Checking 0x7fd979c47000/57344 hole
+(277.108282 page-xfer: 	Found 7fd979c47000/57344
+(277.108284 page-xfer: Adding 7fd979cf3000/1
+(277.108286 page-xfer: Checking 0x7fd979cf3000/4096 hole
+(277.108287 page-xfer: 	Found 7fd979cf3000/4096
+(277.108289 page-xfer: Adding 7fd979cf4000/1
+(277.108451 page-xfer: Adding 7fd979cf5000/1
+(277.108456 page-xfer: Checking 0x7fd979cf5000/4096 hole
+(277.108459 page-xfer: 	Found 7fd979cf5000/4096
+(277.108462 page-xfer: Adding 7fd979cf6000/2
+(277.108544 page-xfer: Adding 7fff2d6b0000/1
+(277.108549 page-xfer: Checking 0x7fff2d6b0000/4096 hole
+(277.108552 page-xfer: 	Found 7fff2d6b0000/4096
+(277.108555 page-xfer: Adding 7fff2d6b1000/3
+(277.110400 page-xfer: Adding 7fff2d6bb000/2
+(277.110405 page-xfer: Checking 0x7fff2d6bb000/8192 hole
+(277.110407 page-xfer: 	Found 7fff2d6bb000/8192
+(277.110433 page-xfer: All pages and pagemaps are received (97)
+(277.115982 page-xfer: Dump file (-1) is received successfully
+(277.124720 page-xfer: Dump file (core-1.img) is received successfully
+(277.124755 page-xfer: Dump file (-1) is received successfully
+(277.125307 page-xfer: Dump file (core-7.img) is received successfully
+(277.125335 page-xfer: Dump file (-1) is received successfully
+(277.125338 page-xfer: Dump file (core-8.img) is received successfully
+(277.125778 page-xfer: Dump file (-1) is received successfully
+(277.125785 page-xfer: Dump file (core-9.img) is received successfully
+(277.125800 page-xfer: Dump file (-1) is received successfully
+(277.134807 page-xfer: Dump file (mm-1.img) is received successfully
+(277.134828 page-xfer: Dump file (-1) is received successfully
+(277.134831 page-xfer: Dump file (files.img) is received successfully
+(277.134834 page-xfer: Dump file (-1) is received successfully
+(277.134836 page-xfer: Dump file (fs-1.img) is received successfully
+(277.134841 page-xfer: Dump file (-1) is received successfully
+(277.134844 page-xfer: Dump file (tmpfs-dev-65.tar.gz.img) is received successfully
+(277.134853 page-xfer: Raw dump file (tmpfs-dev-65.tar.gz.img) is saved successfully
+(277.134855 page-xfer: Dump file (-1) is received successfully
+(277.134857 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.134863 page-xfer: Dump file (-1) is received successfully
+(277.134865 page-xfer: Dump file (tmpfs-dev-64.tar.gz.img) is received successfully
+(277.134874 page-xfer: Raw dump file (tmpfs-dev-64.tar.gz.img) is saved successfully
+(277.134877 page-xfer: Dump file (-1) is received successfully
+(277.134879 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.134881 page-xfer: Dump file (-1) is received successfully
+(277.134882 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.134884 page-xfer: Dump file (-1) is received successfully
+(277.134886 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142866 page-xfer: Dump file (-1) is received successfully
+(277.142877 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142879 page-xfer: Dump file (-1) is received successfully
+(277.142881 page-xfer: Dump file (tmpfs-dev-63.tar.gz.img) is received successfully
+(277.142899 page-xfer: Raw dump file (tmpfs-dev-63.tar.gz.img) is saved successfully
+(277.142901 page-xfer: Dump file (-1) is received successfully
+(277.142903 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142905 page-xfer: Dump file (-1) is received successfully
+(277.142907 page-xfer: Dump file (tmpfs-dev-62.tar.gz.img) is received successfully
+(277.142914 page-xfer: Raw dump file (tmpfs-dev-62.tar.gz.img) is saved successfully
+(277.142916 page-xfer: Dump file (-1) is received successfully
+(277.142918 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142920 page-xfer: Dump file (-1) is received successfully
+(277.142923 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142924 page-xfer: Dump file (-1) is received successfully
+(277.142926 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142928 page-xfer: Dump file (-1) is received successfully
+(277.142930 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.142994 page-xfer: Dump file (-1) is received successfully
+(277.143001 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143004 page-xfer: Dump file (-1) is received successfully
+(277.143006 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143008 page-xfer: Dump file (-1) is received successfully
+(277.143010 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143011 page-xfer: Dump file (-1) is received successfully
+(277.143013 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143238 page-xfer: Dump file (-1) is received successfully
+(277.143246 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143250 page-xfer: Dump file (-1) is received successfully
+(277.143252 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143253 page-xfer: Dump file (-1) is received successfully
+(277.143255 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143265 page-xfer: Dump file (-1) is received successfully
+(277.143267 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143269 page-xfer: Dump file (-1) is received successfully
+(277.143271 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143273 page-xfer: Dump file (-1) is received successfully
+(277.143274 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143276 page-xfer: Dump file (-1) is received successfully
+(277.143278 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.143280 page-xfer: Dump file (-1) is received successfully
+(277.147684 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.147695 page-xfer: Dump file (-1) is received successfully
+(277.147697 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.147699 page-xfer: Dump file (-1) is received successfully
+(277.147701 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.147703 page-xfer: Dump file (-1) is received successfully
+(277.147705 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.151444 page-xfer: Dump file (-1) is received successfully
+(277.151454 page-xfer: Dump file (tmpfs-dev-61.tar.gz.img) is received successfully
+(277.151472 page-xfer: Raw dump file (tmpfs-dev-61.tar.gz.img) is saved successfully
+(277.151475 page-xfer: Dump file (-1) is received successfully
+(277.151477 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.151479 page-xfer: Dump file (-1) is received successfully
+(277.151480 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.151482 page-xfer: Dump file (-1) is received successfully
+(277.151484 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.155801 page-xfer: Dump file (-1) is received successfully
+(277.155810 page-xfer: Dump file (tmpfs-dev-60.tar.gz.img) is received successfully
+(277.155828 page-xfer: Raw dump file (tmpfs-dev-60.tar.gz.img) is saved successfully
+(277.155831 page-xfer: Dump file (-1) is received successfully
+(277.155833 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.155835 page-xfer: Dump file (-1) is received successfully
+(277.155837 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.155839 page-xfer: Dump file (-1) is received successfully
+(277.156148 page-xfer: Dump file (tmpfs-dev-58.tar.gz.img) is received successfully
+(277.156169 page-xfer: Raw dump file (tmpfs-dev-58.tar.gz.img) is saved successfully
+(277.156173 page-xfer: Dump file (-1) is received successfully
+(277.156175 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.156177 page-xfer: Dump file (-1) is received successfully
+(277.156179 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.156181 page-xfer: Dump file (-1) is received successfully
+(277.156183 page-xfer: Dump file (mountpoints-12.img) is received successfully
+(277.158260 page-xfer: Dump file (-1) is received successfully
+(277.158269 page-xfer: Dump file (pstree.img) is received successfully
+(277.158282 page-xfer: Dump file (-1) is received successfully
+(277.158285 page-xfer: Dump file (utsns-11.img) is received successfully
+(277.158290 page-xfer: Dump file (-1) is received successfully
+(277.158292 page-xfer: Dump file (ipcns-var-10.img) is received successfully
+(277.158298 page-xfer: Dump file (-1) is received successfully
+(277.158300 page-xfer: Dump file (timens-0.img) is received successfully
+(277.158306 page-xfer: Dump file (-1) is received successfully
+(277.158314 page-xfer: Dump file (cgroup.img) is received successfully
+(277.158321 page-xfer: Dump file (-1) is received successfully
+(277.463626 page-xfer: Dump file (inventory.img) is received successfully
+(277.463874 page-xfer: Dump file (-1) is received successfully
+(277.467245 page-xfer: xfer-server: 5th iteration completed (timestamp: 1796309620.783965).
+(277.483651 page-xfer: Session over
+(277.483657 page-xfer: Xfer Server finished (timestamp: 1796309620.800379)

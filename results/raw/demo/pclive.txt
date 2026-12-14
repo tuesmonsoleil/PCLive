@@ -1,0 +1,83 @@
+[ycsb_trial 05:31:23] 切換 pclive、RP=1
+[ycsb_trial 05:31:26] YCSB load RECORDS=400000
+[2026-12-03 05:31:26.383] YCSB load  records=400000 read:update=90:10 -> /home/student/pclive-results/demo_pclive_load
+[OVERALL], RunTime(ms), 116660
+[OVERALL], Throughput(ops/sec), 3428.7673581347503
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1159.1341775
+[INSERT], 99thPercentileLatency(us), 3059
+dbsize 400002 expected 400000
+[ycsb_trial 05:33:23] trial：read=90% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 05:33:23.323] monitor started on pclive-destination -> /home/student/pclive-results/demo_pclive/pclive-destination
+[2026-12-03 05:33:23.347] YCSB run  records=400000 read:update=90:10 -> /home/student/pclive-results/demo_pclive
+ping log -> /home/student/pclive-results/demo_pclive/ping.csv
+ts,pid,comm,cpu_pct,rss_kb
+05:33:39,483217,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/t
+05:33:40,483217,"/home/student/PCLive/pc_live/criu/criu/criu xfer-server -D /mnt/pclive_img --address 0.0.0.0 --port 5050 --iterations 5 --rp 1 -B /mnt/pclive/rootfs -C redis --work-dir /var/tmp/pclive_work -v4 -o /var/t
+system used MB: min 1067  peak 1850  (samples 32)
+Shmem peak MB : 619
+criu           peak CPU   72.0%  peak RSS    616.0 MB
+runc           peak CPU    1.0%  peak RSS     11.6 MB
+redis-server   peak CPU    3.0%  peak RSS    612.4 MB
+[2026-12-03 05:33:55.252] monitor stopped -> /home/student/pclive-results/demo_pclive/pclive-destination
+{
+  "probes": 2904,
+  "ok": 2889,
+  "failed": 15,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.466,
+  "rtt_ms_p99": 3.64,
+  "outages": [
+    {
+      "start": 1796304818.875909,
+      "end": 1796304819.303562,
+      "ms": 427.7,
+      "recovered": true
+    },
+    {
+      "start": 1796304824.290519,
+      "end": 1796304824.5619721,
+      "ms": 271.5,
+      "recovered": true
+    },
+    {
+      "start": 1796304827.1391401,
+      "end": 1796304827.2957802,
+      "ms": 156.6,
+      "recovered": true
+    },
+    {
+      "start": 1796304829.8598921,
+      "end": 1796304830.103065,
+      "ms": 243.2,
+      "recovered": true
+    },
+    {
+      "start": 1796304832.6239119,
+      "end": 1796304833.235345,
+      "ms": 611.4,
+      "recovered": true
+    },
+    {
+[2026-12-03 05:33:55.297] OK -> /home/student/pclive-results/demo_pclive
+[ycsb_trial 05:33:55] destination hello=demo_pclive（預期 demo_pclive）dbsize=400002（至少 400000）
+----EVENTS
+migrate_start 1796304818.327059216
+iter_start 5 1796304832.607021692
+last_byte_received 1796304833.240973143
+restore_end 1796304833.250606670 rc=0
+migrate_end 1796304834.687127830 rc=0
+----PING
+{
+  "probes": 2904,
+  "ok": 2889,
+  "failed": 15,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.466,
+  "rtt_ms_p99": 3.64,
+  "outages": [
+    {
+      "start": 1796304818.875909,
+      "end": 1796304819.303562,

@@ -1,0 +1,48 @@
+{
+  "probes": 3029,
+  "ok": 3014,
+  "failed": 15,
+  "never_up": false,
+  "recovered": true,
+  "rtt_ms_median": 0.467,
+  "rtt_ms_p99": 4.162,
+  "outages": [
+    {
+      "start": 1796268922.2882051,
+      "end": 1796268922.340672,
+      "ms": 52.5,
+      "recovered": true
+    },
+    {
+      "start": 1796268932.468088,
+      "end": 1796268932.722652,
+      "ms": 254.6,
+      "recovered": true
+    },
+    {
+      "start": 1796268937.914183,
+      "end": 1796268938.172412,
+      "ms": 258.2,
+      "recovered": true
+    },
+    {
+      "start": 1796268941.262788,
+      "end": 1796268941.501968,
+      "ms": 239.2,
+      "recovered": true
+    },
+    {
+      "start": 1796268944.146164,
+      "end": 1796268944.393679,
+      "ms": 247.5,
+      "recovered": true
+    },
+    {
+      "start": 1796268946.8946059,
+      "end": 1796268947.6223881,
+      "ms": 727.8,
+      "recovered": true
+    }
+  ],
+  "max_outage_ms": 727.8
+}

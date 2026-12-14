@@ -1,0 +1,72 @@
+Command line: -t -db site.ycsb.db.RedisClient -P /home/student/pclive-results/baseline_rp1_r10_5/workload.properties -threads 4 -s -target 2000
+YCSB Client 0.17.0
+
+Loading workload...
+Starting test.
+Maximum execution time specified as: 90 secs
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+DBWrapper: report latency for each error is false and specific error codes to track for latency are: []
+2026-12-02 23:36:11:934 0 sec: 33 operations; ∞ current ops/sec; est completion in 0 second [READ: Count=5, Max=77631, Min=420, Avg=16363, 90=77631, 99=77631, 99.9=77631, 99.99=77631] [UPDATE: Count=140, Max=40351, Min=514, Avg=3109.74, 90=4219, 99=39647, 99.9=40351, 99.99=40351] 
+2026-12-02 23:36:12:697 1 sec: 1817 operations; 1780.44 current ops/sec; est completion in 12 days 18 hours [READ: Count=174, Max=6111, Min=329, Avg=988.08, 90=1716, 99=3229, 99.9=6111, 99.99=6111] [UPDATE: Count=1538, Max=8187, Min=251, Avg=927.91, 90=1682, 99=3663, 99.9=7083, 99.99=8187] 
+2026-12-02 23:36:13:695 2 sec: 3815 operations; 2002 current ops/sec; est completion in 12 days 3 hours [READ: Count=216, Max=8543, Min=310, Avg=798.64, 90=1279, 99=2927, 99.9=8543, 99.99=8543] [UPDATE: Count=1744, Max=8735, Min=251, Avg=707.9, 90=1081, 99=3783, 99.9=6179, 99.99=8735] 
+2026-12-02 23:36:14:695 3 sec: 5815 operations; 2000 current ops/sec; est completion in 11 days 22 hours [READ: Count=193, Max=7699, Min=273, Avg=1080.46, 90=1878, 99=6247, 99.9=7699, 99.99=7699] [UPDATE: Count=1809, Max=11911, Min=266, Avg=929.51, 90=1712, 99=5555, 99.9=8895, 99.99=11911] 
+2026-12-02 23:36:15:695 4 sec: 7815 operations; 2000 current ops/sec; est completion in 11 days 20 hours [READ: Count=196, Max=3945, Min=348, Avg=986.05, 90=1586, 99=3043, 99.9=3945, 99.99=3945] [UPDATE: Count=1800, Max=5047, Min=275, Avg=966.41, 90=1588, 99=3287, 99.9=4723, 99.99=5047] 
+2026-12-02 23:36:16:695 5 sec: 9815 operations; 2000 current ops/sec; est completion in 11 days 19 hours [READ: Count=209, Max=8183, Min=295, Avg=934.44, 90=1600, 99=2749, 99.9=8183, 99.99=8183] [UPDATE: Count=1791, Max=6059, Min=312, Avg=925.47, 90=1529, 99=3227, 99.9=4555, 99.99=6059] 
+2026-12-02 23:36:17:695 6 sec: 11814 operations; 1997 current ops/sec; est completion in 11 days 18 hours [READ: Count=188, Max=9751, Min=353, Avg=1031.84, 90=1543, 99=3093, 99.9=9751, 99.99=9751] [UPDATE: Count=1811, Max=9247, Min=277, Avg=1040.17, 90=1674, 99=3561, 99.9=7343, 99.99=9247] 
+2026-12-02 23:36:18:695 7 sec: 13815 operations; 2001 current ops/sec; est completion in 11 days 17 hours [READ: Count=210, Max=1841, Min=282, Avg=609.96, 90=909, 99=1565, 99.9=1841, 99.99=1841] [UPDATE: Count=1794, Max=7459, Min=249, Avg=636.46, 90=973, 99=1915, 99.9=3911, 99.99=7459] 
+2026-12-02 23:36:19:695 8 sec: 15815 operations; 2002 current ops/sec; est completion in 11 days 17 hours [READ: Count=190, Max=3675, Min=287, Avg=547.66, 90=722, 99=2073, 99.9=3675, 99.99=3675] [UPDATE: Count=1807, Max=7907, Min=250, Avg=499.97, 90=594, 99=2059, 99.9=6971, 99.99=7907] 
+2026-12-02 23:36:20:696 9 sec: 17817 operations; 2000 current ops/sec; est completion in 11 days 16 hours [READ: Count=200, Max=3795, Min=267, Avg=657.15, 90=915, 99=3695, 99.9=3795, 99.99=3795] [UPDATE: Count=1803, Max=7675, Min=232, Avg=573.51, 90=739, 99=3717, 99.9=5951, 99.99=7675] 
+2026-12-02 23:36:21:695 10 sec: 19815 operations; 2000 current ops/sec; est completion in 11 days 16 hours [READ: Count=192, Max=4331, Min=266, Avg=596.06, 90=889, 99=2119, 99.9=4331, 99.99=4331] [UPDATE: Count=1806, Max=5463, Min=229, Avg=611.46, 90=924, 99=3053, 99.9=4823, 99.99=5463] 
+2026-12-02 23:36:22:695 11 sec: 21816 operations; 1999 current ops/sec; est completion in 11 days 16 hours [READ: Count=211, Max=6315, Min=253, Avg=565.67, 90=756, 99=2345, 99.9=6315, 99.99=6315] [UPDATE: Count=1789, Max=4979, Min=230, Avg=553.94, 90=778, 99=2251, 99.9=3885, 99.99=4979] 
+2026-12-02 23:36:23:695 12 sec: 23814 operations; 2000 current ops/sec; est completion in 11 days 15 hours [READ: Count=216, Max=3769, Min=223, Avg=681.38, 90=1228, 99=3105, 99.9=3769, 99.99=3769] [UPDATE: Count=1785, Max=11167, Min=221, Avg=662.26, 90=1006, 99=3875, 99.9=6079, 99.99=11167] 
+2026-12-02 23:36:24:696 13 sec: 25815 operations; 1999 current ops/sec; est completion in 11 days 15 hours [READ: Count=198, Max=5503, Min=270, Avg=781.79, 90=1444, 99=4991, 99.9=5503, 99.99=5503] [UPDATE: Count=1800, Max=7163, Min=217, Avg=756.67, 90=1373, 99=4331, 99.9=6115, 99.99=7163] 
+2026-12-02 23:36:25:698 14 sec: 27819 operations; 2000 current ops/sec; est completion in 11 days 15 hours [READ: Count=207, Max=6955, Min=359, Avg=1812.18, 90=4045, 99=6711, 99.9=6955, 99.99=6955] [UPDATE: Count=1798, Max=10287, Min=270, Avg=1729.04, 90=3933, 99=7163, 99.9=10119, 99.99=10287] 
+2026-12-02 23:36:26:697 15 sec: 29671 operations; 1852 current ops/sec; est completion in 11 days 16 hours [READ: Count=177, Max=9127, Min=264, Avg=1965.59, 90=4323, 99=8511, 99.9=9127, 99.99=9127] [UPDATE: Count=1678, Max=12343, Min=277, Avg=1761, 90=3877, 99=7623, 99.9=11415, 99.99=12343] 
+2026-12-02 23:36:27:695 16 sec: 30761 operations; 1093.28 current ops/sec; est completion in 12 days [READ: Count=110, Max=8983, Min=374, Avg=2731.16, 90=5759, 99=8671, 99.9=8983, 99.99=8983] [UPDATE: Count=982, Max=244479, Min=313, Avg=3717.95, 90=5423, 99=10975, 99.9=244095, 99.99=244479] 
+2026-12-02 23:36:28:700 17 sec: 31792 operations; 1024.85 current ops/sec; est completion in 12 days 9 hours [READ: Count=86, Max=13951, Min=390, Avg=3967.06, 90=7711, 99=11447, 99.9=13951, 99.99=13951] [UPDATE: Count=939, Max=16623, Min=320, Avg=3851.41, 90=7139, 99=11999, 99.9=12879, 99.99=16623] 
+2026-12-02 23:36:29:698 18 sec: 33055 operations; 1266.8 current ops/sec; est completion in 12 days 14 hours [READ: Count=130, Max=10815, Min=321, Avg=2989.85, 90=6259, 99=9863, 99.9=10815, 99.99=10815] [UPDATE: Count=1133, Max=13855, Min=331, Avg=3155.56, 90=6055, 99=11127, 99.9=13735, 99.99=13855] 
+2026-12-02 23:36:30:696 19 sec: 34228 operations; 1174.17 current ops/sec; est completion in 12 days 20 hours [READ: Count=127, Max=18975, Min=295, Avg=3348.39, 90=5999, 99=16447, 99.9=18975, 99.99=18975] [UPDATE: Count=1054, Max=21311, Min=304, Avg=3355.64, 90=6195, 99=12503, 99.9=21279, 99.99=21311] 
+2026-12-02 23:36:31:696 20 sec: 35437 operations; 1210.21 current ops/sec; est completion in 13 days 1 hour [READ: Count=116, Max=210175, Min=408, Avg=4965.68, 90=5871, 99=18287, 99.9=210175, 99.99=210175] [UPDATE: Count=1097, Max=20287, Min=277, Avg=3105.96, 90=5819, 99=9871, 99.9=18735, 99.99=20287] 
+2026-12-02 23:36:32:696 21 sec: 36986 operations; 1547.45 current ops/sec; est completion in 13 days 3 hours [READ: Count=142, Max=9975, Min=379, Avg=2427.55, 90=4111, 99=9751, 99.9=9975, 99.99=9975] [UPDATE: Count=1398, Max=13951, Min=255, Avg=2572.17, 90=4827, 99=9351, 99.9=11383, 99.99=13951] 
+2026-12-02 23:36:33:696 22 sec: 38016 operations; 1030 current ops/sec; est completion in 13 days 9 hours [READ: Count=116, Max=11767, Min=360, Avg=3868.1, 90=7143, 99=11351, 99.9=11767, 99.99=11767] [UPDATE: Count=914, Max=15263, Min=287, Avg=3863.75, 90=6935, 99=12159, 99.9=14775, 99.99=15263] 
+2026-12-02 23:36:34:697 23 sec: 39502 operations; 1486 current ops/sec; est completion in 13 days 11 hours [READ: Count=150, Max=14607, Min=293, Avg=2794.43, 90=6419, 99=14463, 99.9=14607, 99.99=14607] [UPDATE: Count=1333, Max=17615, Min=270, Avg=2649.91, 90=5471, 99=13087, 99.9=16151, 99.99=17615] 
+2026-12-02 23:36:35:695 24 sec: 42611 operations; 3115.23 current ops/sec; est completion in 13 days [READ: Count=318, Max=6731, Min=293, Avg=1213.32, 90=2663, 99=5275, 99.9=6731, 99.99=6731] [UPDATE: Count=2795, Max=10255, Min=204, Avg=1272.59, 90=2775, 99=6335, 99.9=8895, 99.99=10255] 
+2026-12-02 23:36:36:702 25 sec: 45519 operations; 2896.41 current ops/sec; est completion in 12 days 17 hours [READ: Count=289, Max=15487, Min=266, Avg=1444.89, 90=3079, 99=7371, 99.9=15487, 99.99=15487] [UPDATE: Count=2621, Max=13095, Min=239, Avg=1366.6, 90=2903, 99=5923, 99.9=10239, 99.99=13095] 
+2026-12-02 23:36:37:697 26 sec: 46009 operations; 490.98 current ops/sec; est completion in 13 days 1 hour [READ: Count=57, Max=25743, Min=432, Avg=5584.96, 90=11367, 99=14783, 99.9=25743, 99.99=25743] [UPDATE: Count=436, Max=341247, Min=362, Avg=8483.31, 90=11071, 99=25903, 99.9=341247, 99.99=341247] 
+2026-12-02 23:36:38:695 27 sec: 46587 operations; 578.58 current ops/sec; est completion in 13 days 9 hours [READ: Count=55, Max=20767, Min=1000, Avg=6533.71, 90=12887, 99=19503, 99.9=20767, 99.99=20767] [UPDATE: Count=514, Max=25887, Min=640, Avg=6843.26, 90=11719, 99=21103, 99.9=24719, 99.99=25887] 
+2026-12-02 23:36:39:696 28 sec: 49605 operations; 3018 current ops/sec; est completion in 13 days 1 hour [READ: Count=299, Max=11471, Min=242, Avg=1303.11, 90=3029, 99=7823, 99.9=11471, 99.99=11471] [UPDATE: Count=2727, Max=19071, Min=237, Avg=1318.19, 90=3373, 99=8575, 99.9=11343, 99.99=19071] 
+2026-12-02 23:36:40:696 29 sec: 52049 operations; 2444 current ops/sec; est completion in 12 days 21 hours [READ: Count=253, Max=8687, Min=284, Avg=1621.94, 90=3615, 99=7991, 99.9=8687, 99.99=8687] [UPDATE: Count=2187, Max=13407, Min=243, Avg=1619.03, 90=3711, 99=8927, 99.9=13287, 99.99=13407] 
+2026-12-02 23:36:41:697 30 sec: 53795 operations; 1744.26 current ops/sec; est completion in 12 days 21 hours [READ: Count=179, Max=243967, Min=302, Avg=3055.96, 90=3569, 99=8535, 99.9=243967, 99.99=243967] [UPDATE: Count=1576, Max=244351, Min=274, Avg=2188.55, 90=4007, 99=9879, 99.9=243071, 99.99=244351] 
+2026-12-02 23:36:42:695 31 sec: 55067 operations; 1273.27 current ops/sec; est completion in 13 days [READ: Count=143, Max=24799, Min=301, Avg=3203.46, 90=7435, 99=17919, 99.9=24799, 99.99=24799] [UPDATE: Count=1118, Max=24927, Min=245, Avg=3100.44, 90=7087, 99=17167, 99.9=21199, 99.99=24927] 
+2026-12-02 23:36:43:696 32 sec: 57929 operations; 2862 current ops/sec; est completion in 12 days 18 hours [READ: Count=295, Max=10527, Min=267, Avg=1442.61, 90=3277, 99=8527, 99.9=10527, 99.99=10527] [UPDATE: Count=2565, Max=18079, Min=256, Avg=1381.66, 90=3253, 99=7883, 99.9=13119, 99.99=18079] 
+2026-12-02 23:36:44:695 33 sec: 60700 operations; 2771 current ops/sec; est completion in 12 days 14 hours [READ: Count=292, Max=10983, Min=287, Avg=1300.35, 90=2857, 99=5327, 99.9=10983, 99.99=10983] [UPDATE: Count=2482, Max=14751, Min=238, Avg=1443.15, 90=3221, 99=6499, 99.9=13967, 99.99=14751] 
+2026-12-02 23:36:45:696 34 sec: 62040 operations; 1340 current ops/sec; est completion in 12 days 16 hours [READ: Count=122, Max=281343, Min=365, Avg=4565.06, 90=6467, 99=18367, 99.9=281343, 99.99=281343] [UPDATE: Count=1222, Max=281343, Min=291, Avg=2812.56, 90=5579, 99=16159, 99.9=280575, 99.99=281343] 
+2026-12-02 23:36:46:698 35 sec: 62797 operations; 755.49 current ops/sec; est completion in 12 days 21 hours [READ: Count=77, Max=14919, Min=574, Avg=5130.08, 90=10191, 99=14559, 99.9=14919, 99.99=14919] [UPDATE: Count=673, Max=30319, Min=333, Avg=5294.57, 90=10039, 99=15647, 99.9=29599, 99.99=30319] 
+2026-12-02 23:36:47:697 36 sec: 64535 operations; 1743.23 current ops/sec; est completion in 12 days 21 hours [READ: Count=204, Max=25439, Min=279, Avg=2337.61, 90=5279, 99=10319, 99.9=25439, 99.99=25439] [UPDATE: Count=1534, Max=28031, Min=219, Avg=2265.3, 90=5251, 99=14415, 99.9=25759, 99.99=28031] 
+2026-12-02 23:36:48:695 37 sec: 67040 operations; 2502.5 current ops/sec; est completion in 12 days 18 hours [READ: Count=262, Max=10215, Min=272, Avg=1536.01, 90=3167, 99=6367, 99.9=10215, 99.99=10215] [UPDATE: Count=2243, Max=24719, Min=212, Avg=1584.36, 90=3559, 99=7283, 99.9=19375, 99.99=24719] 
+2026-12-02 23:36:49:702 38 sec: 69289 operations; 2235.59 current ops/sec; est completion in 12 days 16 hours [READ: Count=227, Max=22655, Min=260, Avg=1404.92, 90=2965, 99=6839, 99.9=22655, 99.99=22655] [UPDATE: Count=2022, Max=23071, Min=235, Avg=1356.68, 90=2877, 99=6931, 99.9=18079, 99.99=23071] 
+2026-12-02 23:36:50:695 39 sec: 69289 operations; 0 current ops/sec; est completion in 13 days [READ: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] [UPDATE: Count=0, Max=0, Min=9223372036854775807, Avg=NaN, 90=0, 99=0, 99.9=0, 99.99=0] 
+redis.clients.jedis.exceptions.JedisConnectionException: java.net.SocketTimeoutException: Read timed out
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:202)
+	at redis.clients.util.RedisInputStream.readByte(RedisInputStream.java:40)
+	at redis.clients.jedis.Protocol.process(Protocol.java:151)
+	at redis.clients.jedis.Protocol.read(Protocol.java:215)
+	at redis.clients.jedis.Connection.readProtocolWithCheckingBroken(Connection.java:340)
+	at redis.clients.jedis.Connection.getStatusCodeReply(Connection.java:239)
+	at redis.clients.jedis.Jedis.hmset(Jedis.java:705)
+	at site.ycsb.db.RedisClient.update(RedisClient.java:156)
+	at site.ycsb.DBWrapper.update(DBWrapper.java:198)
+	at site.ycsb.workloads.CoreWorkload.doTransactionUpdate(CoreWorkload.java:814)
+	at site.ycsb.workloads.CoreWorkload.doTransaction(CoreWorkload.java:647)
+	at site.ycsb.ClientThread.run(ClientThread.java:122)
+	at java.base/java.lang.Thread.run(Thread.java:829)
+Caused by: java.net.SocketTimeoutException: Read timed out
+	at java.base/java.net.SocketInputStream.socketRead0(Native Method)
+	at java.base/java.net.SocketInputStream.socketRead(SocketInputStream.java:115)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:168)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:140)
+	at java.base/java.net.SocketInputStream.read(SocketInputStream.java:126)
+	at redis.clients.util.RedisInputStream.ensureFill(RedisInputStream.java:196)
+	... 12 more

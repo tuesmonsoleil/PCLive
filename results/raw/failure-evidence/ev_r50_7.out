@@ -1,0 +1,13 @@
+[ycsb_trial 06:49:00] 切換 pclive、RP=1
+[ycsb_trial 06:51:14] YCSB load RECORDS=400000
+[2026-12-03 06:51:14.154] YCSB load  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_7_load
+[OVERALL], RunTime(ms), 116822
+[OVERALL], Throughput(ops/sec), 3424.0126003663695
+[INSERT], Operations, 400000
+[INSERT], AverageLatency(us), 1161.718495
+[INSERT], 99thPercentileLatency(us), 2305
+dbsize 400002 expected 400000
+[ycsb_trial 06:53:11] trial：read=50% TARGET_OPS=2000 MIGRATE_AT=15
+[2026-12-03 06:53:11.199] monitor started on pclive-destination -> /home/student/pclive-results/ev_r50_7/pclive-destination
+[2026-12-03 06:53:11.220] YCSB run  records=400000 read:update=50:50 -> /home/student/pclive-results/ev_r50_7
+ping log -> /home/student/pclive-results/ev_r50_7/ping.csv
