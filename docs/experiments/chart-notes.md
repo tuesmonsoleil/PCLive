@@ -1,8 +1,8 @@
 # 實驗圖表說明
 
-整理：C｜2026-12-06｜數據：B 交付包 `results/raw/pclive-results`（12/02–12/03 跑的 62 個 trial：50 個 baseline/PCLive＋12 個 RP=2、4）
+2026-12-06｜數據：`results/raw/migration-trials/`（12/02–12/03 跑的 62 個 trial：50 個 baseline/PCLive＋12 個 RP=2、4）
 
-這些圖都由 C 的 `scripts/plot_results.py` 從 B 的原始數據重新畫出。和 B 交付包裡的圖相比，改了三件事：
+這些圖都由 `scripts/benchmark/plot_results.py` 從原始數據重新畫出。和初版圖表相比，改了三件事：
 1. **長條改畫中位數**，鬚線為最小～最大值，每個點是一次 trial。baseline 80:20 有一次 37.9 秒的離群值，平均會被拉到 10.2 秒；圖中把它畫在上緣並標出數值。
 2. **拿掉 `fig_throughput.png`**：遷移後 YCSB 連線被關閉，大部分 trial 沒有吞吐量摘要。吞吐量改看 timeline 圖。
 3. **restore time 只畫 baseline**：PCLive 沒有「收到最後一個 byte」的對應事件，算出來只有 0.01 秒，沒有意義。
@@ -43,14 +43,14 @@
 3. **沒有 pclive_g**：pclive_g 的 final dump 有作者實作的缺陷，無法比較三版。
 4. **Destination 的 CPU 包含 YCSB／PING client**，因為 client 跑在 Destination，所以 CPU 圖只能看趨勢。
 5. **量測在 restore 後約 1 秒就停止**：YCSB 連線斷掉後就結束，`trial_run.sh` 隨即停止取樣，所以看不到遷移後吞吐量恢復的那一段。
-6. **記憶體峰值的計算範圍**：取 downtime 開始前 5 秒到量測結束之間的峰值，所以 shmem 數字和 B 的表格略有差異（例如 RP=1 50:50：C 40 MB、B 31 MB），趨勢相同。
+6. **記憶體峰值的計算範圍**：取 downtime 開始前 5 秒到量測結束之間的峰值，所以 shmem 數字和結果文件的表格略有差異（例如 RP=1 50:50：本圖 40 MB、結果文件 31 MB），趨勢相同。
 7. 400 MB、限速 2,000 ops/s、同一台電腦上的 VM：規模比論文（3.7 GB、1 Gbps 實體網路）小很多，只能比較趨勢，不能直接比較絕對數值。
 
 ## 重畫指令（Windows PowerShell）
-在本包的 `scripts` 資料夾執行；`$R` 指向 B 交付包裡的原始數據（依你解壓縮的位置調整）。
+在 `scripts/benchmark` 資料夾執行；`$R` 指向原始數據。
 ```powershell
 cd scripts
-$R = "<B交付包>\數據_原始結果\pclive-results"
+$R = "..\..\results\raw\migration-trials"
 python plot_results.py --results $R --groups baseline_rp1 pclive_rp1 --labels baseline PCLive --skip-restore pclive_rp1 --out ..\charts_ycsb --timeline-ratio 90 --window -20 5
 python plot_results.py --results $R --groups pclive_rp1 pclive_rp2 pclive_rp4 --labels RP=1 RP=2 RP=4 --ratios 50 10 --skip-restore pclive_rp1 pclive_rp2 pclive_rp4 --out ..\charts_rp --timeline-ratio 50 --window -20 5
 ```

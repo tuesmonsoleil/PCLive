@@ -1,6 +1,6 @@
 # 跨 VM 遷移實作
 
-> 作者：B｜2026-12-03｜範圍：在兩台 VirtualBox VM 之間，用 PCLive 與原版 CRIU 即時遷移 Redis container 的實作、遇到的問題與限制。數據見 `../experiments/ycsb-results-and-limitations.md`，逐步重跑見 `../runbook/setup-and-experiment-log.md`、`../runbook/demo-and-troubleshooting.md`。
+> 2026-12-03｜範圍：在兩台 VirtualBox VM 之間，用 PCLive 與原版 CRIU 即時遷移 Redis container 的實作、遇到的問題與限制。數據見 `../experiments/ycsb-results-and-limitations.md`，逐步重跑見 `../runbook/setup-and-experiment-log.md`、`../runbook/demo-and-troubleshooting.md`。
 > 標「推測」的是尚未用實驗驗證的原因，寫進報告時請保留這個語氣。
 
 ## 1. 實作範圍
@@ -8,7 +8,7 @@
 - 建立可重複的環境（兩台 VM、NFS 共享 rootfs、Redis container）
 - 寫遷移驅動腳本（Source 端 pre-dump 迴圈與 final dump、Destination 端接收端、版本切換）
 - 修補一個會讓 restore 失敗的競態條件
-- 接上 C 的 YCSB／PING／monitor 量測腳本，跑完整批次實驗
+- 接上 YCSB／PING／monitor 量測腳本，跑完整批次實驗
 
 沒有修改的部分：PCLive 的 pipelined restore 邏輯、`xfer-server` 協定。唯一改動的 PCLive 原始碼是 `cr-service.c` 的 FIFO 等待邏輯（見 4.2）。
 
@@ -34,7 +34,7 @@ Source VM 10.0.50.3                      Destination VM 10.0.50.4
 | `dst_start_server.sh` | Destination | 清理殘留、確認版本一致、掛 tmpfs、啟動接收端 |
 | `src_migrate.sh` | Source | 4 輪 pre-dump → final dump → 輪詢目的端服務 → 記錄時間戳與統計 |
 | `patch_fifo.sh` | Destination（一次） | 修補 FIFO 競態並重編 criu |
-| `ycsb_trial.sh`／`ycsb_batch.sh` | Destination | 單次／批次，接上 C 的量測 |
+| `ycsb_trial.sh`／`ycsb_batch.sh` | Destination | 單次／批次，接上量測腳本 |
 
 **一次遷移的時序**
 1. Destination 啟動接收端；Source 重啟 Redis container 並載入資料。
@@ -75,11 +75,11 @@ PCLive 的 pre-dump 必須額外送「重建所需的 metadata」，否則目的
 | 複製 VM 後兩台拿到同一 IP | 重產 machine-id |
 | VM 極慢 | 關 Windows 的 Hyper-V |
 
-### 4.5 YCSB 整合（C 的腳本 ↔ B 的遷移）
-- 在 Destination 跑 client，`ycsb_trial.sh --migrate` 透過 ssh 讓 Source 跑 `src_migrate.sh`，再把時間戳轉成 C 的 `events.txt` 格式（`iter_start 5`、`last_byte_received`、`restore_end`）。
-- 對 C 的 `trial_run.sh` 只改一處：`ALLOW_YCSB_FAIL=1` 時不要求 YCSB 有摘要（遷移後連線被關，本來就不會有）。
+### 4.5 YCSB 整合（量測腳本 ↔ 遷移腳本）
+- 在 Destination 跑 client，`ycsb_trial.sh --migrate` 透過 ssh 讓 Source 跑 `src_migrate.sh`，再把時間戳轉成 `events.txt` 格式（`iter_start 5`、`last_byte_received`、`restore_end`）。
+- 對 `trial_run.sh` 只改一處：`ALLOW_YCSB_FAIL=1` 時不要求 YCSB 有摘要（遷移後連線被關，本來就不會有）。
 - **必須限速**（`TARGET_OPS=2000`）：不限速的寫入約 100 MB/s，與傳輸速度相當，每輪 580–750 MB 都是 dirty 頁，pre-copy 不收斂（VM 遷移的經典情況），downtime 由 final dump 主導（5–10 s），RP 的差異完全被雜訊蓋過。
-- 資料量縮為 400MB：C 原本的 100 萬筆會超過 tmpfs 3g。
+- 資料量縮為 400MB：原本規劃的 100 萬筆會超過 tmpfs 3g。
 - **批次自動化**：`ycsb_batch.sh` 對每個 tag 最多嘗試 3 次，已 OK 的略過；每次嘗試前先卸載 criu-root；`ycsb_trial.sh --migrate` 加 240 秒逾時（4.6）。
 
 ### 4.6 PCLive restore 偶發 segfault 與卡死（未解決）
@@ -92,7 +92,7 @@ PCLive 的 pre-dump 必須額外送「重建所需的 metadata」，否則目的
 
 ## 5. 版本與限制
 - **pclive_g**：**失敗，列為限制**。4 輪 pre-dump 成功，但 final dump 送出不合法的 iov（`p 0x2000042000000000 [1107296256]`），Source 卡在 splice，Destination 報 `Page entry address ... outside of VMA ffffffffff600000`。推測是作者在 `cr-dump.c` 的 `dump_aio_ring_flag` 暫時解法（final dump 以 pre-dump 模式送頁）造成。不再投入。
-- **`display-stats`**：欄位（`pages_written` 等）沒有出現在 criu log，目前只有每輪 `Sent N (KB)` 可用，已足夠估算 dirty 量（給 D 的 Adaptive-k 用，見 `../experiments/predump-statistics.md`）。
+- **`display-stats`**：欄位（`pages_written` 等）沒有出現在 criu log，目前只有每輪 `Sent N (KB)` 可用，已足夠估算 dirty 量（給 Adaptive-k 用，見 `../experiments/predump-statistics.md`）。
 
 ## 6. 重現
 ```bash

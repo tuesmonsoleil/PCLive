@@ -51,7 +51,7 @@ PCLive downtime ≈ final dump 與傳輸時間 ＋ 最後一輪差異的還原�
 
 另外，pc_live/criu/migration_agent/ 提供遷移代理程式，runc 也配合加入 --iterations、--rp 等參數。
 
-與實驗失敗的關聯： B 的重現實驗中，連續 7 次 PCLive 遷移有 3 次失敗，restore.log 都是同一個錯誤：BUG at criu/mem.c:1568，接著 segfault。失敗發生在 Destination 的 restore，5 輪資料都已收完。該處位於 prst_read_pages 的 BUG_ON(!src_vma->e->is_deleted)，假設還原後續輪的頁時，鄰近 VMA 是「已刪除」的佔位。推測 Redis 在輪與輪之間改變了記憶體配置（VMA 合併／分裂），與作者註明「部分 VMA 變動情況尚未處理」相符，但尚未比對各輪的 VMA 資訊，屬推測。
+與實驗失敗的關聯： 重現實驗中，連續 7 次 PCLive 遷移有 3 次失敗，restore.log 都是同一個錯誤：BUG at criu/mem.c:1568，接著 segfault。失敗發生在 Destination 的 restore，5 輪資料都已收完。該處位於 prst_read_pages 的 BUG_ON(!src_vma->e->is_deleted)，假設還原後續輪的頁時，鄰近 VMA 是「已刪除」的佔位。推測 Redis 在輪與輪之間改變了記憶體配置（VMA 合併／分裂），與作者註明「部分 VMA 變動情況尚未處理」相符，但尚未比對各輪的 VMA 資訊，屬推測。
 
 # 優化（Optimization）：延遲還原點 k 的選擇
 
@@ -89,7 +89,7 @@ Downtime： 三種 k 的中位數都在 0.92–1.12 s，差距小於同組內的
 
 規模差異： 論文使用約 3.7 GB 資料與 1 Gbps 實體網路；本組為 400 MB、同一台電腦上的兩台 VM，只能比較趨勢。
 
-對照：不限速寫入時 pre-copy 不收斂。 B 另以 650 MB、背景不限速寫入（熱點 100 MB）測試 9 次：第 1 輪 sent_kb 約 798,000 KB（整份），第 2 輪 650,000–772,000，第 3–5 輪 594,000–618,000，dirty 比例約 75–95%，每輪幾乎不下降。這才是論文所說「寫入密集」的情況；但此時 RP 的效果也看不出來，因為 final dump 本身就很重。
+對照：不限速寫入時 pre-copy 不收斂。 另以 650 MB、背景不限速寫入（熱點 100 MB）測試 9 次：第 1 輪 sent_kb 約 798,000 KB（整份），第 2 輪 650,000–772,000，第 3–5 輪 594,000–618,000，dirty 比例約 75–95%，每輪幾乎不下降。這才是論文所說「寫入密集」的情況；但此時 RP 的效果也看不出來，因為 final dump 本身就很重。
 
 ## 4. 結論與 k 的選擇建議
 
@@ -99,7 +99,7 @@ Downtime： 三種 k 的中位數都在 0.92–1.12 s，差距小於同組內的
 
 預設 k = 1：立即開始管線化還原，downtime 與記憶體都不比其他 k 差。
 
-只有在每輪 dirty 資料量接近整份記憶體時才考慮提高 k：也就是大部分頁面每輪都被改寫，此時早期還原的工作會被後續輪次覆蓋。判斷方式是以 profiling 遷移計算 dirty 比例 ≈ 第 i 輪 sent_kb ÷ 第 1 輪 sent_kb（i = 2–4）。本組限速 YCSB 屬低 dirty 比例；B 的不限速測試約 75–95%，但該情況下 pre-copy 本身不收斂，應優先考慮減少迭代或限速，而不是單靠調整 k。
+只有在每輪 dirty 資料量接近整份記憶體時才考慮提高 k：也就是大部分頁面每輪都被改寫，此時早期還原的工作會被後續輪次覆蓋。判斷方式是以 profiling 遷移計算 dirty 比例 ≈ 第 i 輪 sent_kb ÷ 第 1 輪 sent_kb（i = 2–4）。本組限速 YCSB 屬低 dirty 比例；不限速測試約 75–95%，但該情況下 pre-copy 本身不收斂，應優先考慮減少迭代或限速，而不是單靠調整 k。
 
 提高 k 前需確認 Destination 有足夠空間暫存 k − 1 輪的映像：本組量到暫存成本約 700 MB 以上。
 
@@ -107,7 +107,7 @@ Downtime： 三種 k 的中位數都在 0.92–1.12 s，差距小於同組內的
 
 RP = 2、4 各只有 3 次，樣本小。
 
-只統計成功的遷移。B 的重現測試中 PCLive restore 連續 7 次有 3 次失敗（樣本小，且固定 50:50，不能當成一般失敗率）；全部批次中 48 個 tag 有 16 次重試（PCLive 14、baseline 2），RP 比較另有 6 次逾時重試。
+只統計成功的遷移。重現測試中 PCLive restore 連續 7 次有 3 次失敗（樣本小，且固定 50:50，不能當成一般失敗率）；全部批次中 48 個 tag 有 16 次重試（PCLive 14、baseline 2），RP 比較另有 6 次逾時重試。
 
 未能測試 PCLiveG：其 final dump 在本組環境中失敗。
 

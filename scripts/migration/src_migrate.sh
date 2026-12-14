@@ -57,7 +57,7 @@ stamp() {
 }
 
 # ----------------------------------------------------------------------------
-# 每輪 dump 統計（給 D 的 Adaptive-k 用）
+# 每輪 dump 統計（Adaptive-k 分析用）
 #   runc 會讓 criu 讀 /etc/criu/runc.conf（runc libcontainer/criu_linux.go:168），
 #   在裡面放 display-stats，criu 每輪結束就把統計印進 $WORK_DIR/dump.log。
 #   dump.log 每輪會被覆蓋，所以每輪結束立刻複製並解析。
@@ -160,7 +160,7 @@ for ((i = 1; i < ITERATIONS; i++)); do
     # prestore 讀到 EOF → "Reading from pipe failed"。間隔不算進 downtime。
     sleep "${ROUND_GAP:-2}"
 
-    # TODO(B)（優化：Adaptive-k 的接入點，D 負責）：
+    # TODO（優化：Adaptive-k 的接入點）：
     #   在這裡讀取本輪實際傳出的 dirty 頁數（可從 criu log 或 --display-stats 取得），
     #   算出 dirty 比例，據此決定 destination 的 RP。注意 RP 是 xfer-server 啟動時
     #   就固定的參數，所以「動態決定」需要 (a) 先用前幾輪統計預估再啟動 server，
@@ -235,7 +235,7 @@ echo "[src] variant=$VARIANT iterations=$ITERATIONS rp=$RP downtime=${DOWNTIME}s
 # 2. 重複實驗：每組設定要重跑 ≥5 次（論文做法）。每次前要：
 #      (a) 在 source 重新啟動 container 並預熱負載（YCSB load）
 #      (b) 在 destination 清掉 image、重新啟動 server（dst_start_server.sh 會清）
-#    建議外面再包一層 run_experiment.sh 做迴圈（C 負責）。
+#    建議外面再包一層 run_experiment.sh 做迴圈。
 # 3. 失敗時：xfer-server 若卡住，先看 $WORK_DIR 下的 log（-v4）。
 #    常見原因：兩邊 criu 版本不一致、tcp-established 需要的 kernel 設定、
 #    bundle 路徑兩台不同、destination 的 tmpfs 太小。

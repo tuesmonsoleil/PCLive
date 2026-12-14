@@ -44,7 +44,7 @@ xfer-server 收到資料後，會自己 fork 出 `/usr/local/sbin/runc restore -
 - `pc_live/criu/migration_agent/` **是半成品**，不能用：client 的 `startMigration()` 只印一行字；server 的 page-server 啟動被註解掉；`mig_agent_server.c:137` 還引用了 struct 裡不存在的 `nfs_host_ip` 欄位（編不過）。不要花時間在這。
 - `pc_live/criu/microbm-testsuite` 和 `microbm-tests-custom` 是記憶體／pstree 子系統的微基準測試，可作為功能驗證，不是遷移流程。
 
-## 還沒搞清楚（B 要實測確認）
+## 還沒搞清楚（待實測確認）
 
 1. 各輪 pre-dump 與 final dump 實際要帶哪些 `--dump-info`（看 `cr-dump.c` 中 `cr_dinfo_bitmap` 的使用處，以及論文 §3.3.1：pre-dump 要送 process tree、namespace、cgroup、address space layout、file info）
 2. PCLiveG 的 `pc_live_g/` 啟動方式是否與 `pc_live/` 相同（旗標差異用 `diff` 比較）

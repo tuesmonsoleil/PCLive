@@ -28,7 +28,7 @@
 #       echo "student ALL=(ALL) NOPASSWD: ALL" | sudo tee /etc/sudoers.d/pclive
 #   (3) 兩台的 ~/b_scripts 腳本版本一致
 #
-# 【給 C】要換成 YCSB：改 load_data()（YCSB load）與 start_write_load()（YCSB run）即可。
+# 若要換成 YCSB：改 load_data()（YCSB load）與 start_write_load()（YCSB run）即可。
 # ============================================================================
 set -uo pipefail
 [[ $EUID -eq 0 ]] || { echo "請用 sudo 執行"; exit 1; }

@@ -1,6 +1,6 @@
 # YCSB 遷移實驗結果、RP 比較與限制
 
-> 整理：B｜2026-12-03｜50 個 trial 全部 `STATUS=OK`（2 版 × 5 讀寫比 × 5 次）。原始資料 `results/raw/migration-trials/`，圖表與表格 `results/ycsb/`。
+> 2026-12-03｜50 個 trial 全部 `STATUS=OK`（2 版 × 5 讀寫比 × 5 次）。原始資料 `results/raw/migration-trials/`，圖表與表格 `results/ycsb/`。
 
 ## 實驗條件
 - 資料：Redis 400,000 筆（約 400MB）；YCSB 4 執行緒、限速 `TARGET_OPS=2000`、持續 90 s，開始後 15 s 觸發遷移

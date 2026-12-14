@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # ============================================================================
-# ycsb_trial.sh — 在 DESTINATION 上執行：C 的 YCSB/PING/monitor + B 的遷移腳本
+# ycsb_trial.sh — 在 DESTINATION 上執行：量測腳本（YCSB/PING/monitor）＋遷移腳本
 #
 # 為什麼在 destination 跑：client 不能放在被遷移的主機（source）上。
 # 每一次 trial：
@@ -8,7 +8,7 @@
 #   2. 本機（dst）啟動 dst_start_server.sh（背景）
 #   3. ssh source：重啟 redis container
 #   4. 本機 run_ycsb.sh load（連 source，載入 RECORDS 筆）
-#   5. C 的 trial_run.sh：monitor + PING（PING_HOSTS=src,dst）+ YCSB run（限速 TARGET_OPS），
+#   5. trial_run.sh：monitor + PING（PING_HOSTS=src,dst）+ YCSB run（限速 TARGET_OPS），
 #      MIGRATE_AT 秒後呼叫 MIGRATE_CMD（= 本腳本的 --migrate 模式 → ssh source 跑 src_migrate.sh，
 #      再把 source 時間戳轉成 events.txt）
 #
@@ -20,7 +20,7 @@
 #   for r in 90 80 50 20 10; do for i in 1 2 3 4 5; do
 #     TARGET_OPS=2000 ./ycsb_trial.sh pclive $r 1 pclive_r${r}_$i || break 2; done; done
 #
-# 環境變數：C_DIR（C 的腳本目錄，預設 ~/pclive_scripts）、TARGET_OPS（必須 >0，見下）、
+# 環境變數：C_DIR（量測腳本目錄，預設 ~/pclive_scripts）、TARGET_OPS（必須 >0，見下）、
 #           RECORDS（預設 400000 ≈ 400MB；1M 筆會超過 destination 的 tmpfs 3g 與 6GB RAM）、
 #           MIGRATE_AT（load 完後等幾秒才遷移，預設 15）、DURATION（YCSB run 秒數，預設 90）
 # ⚠️ TARGET_OPS 一定要設（建議 1000–5000），不限速的寫入不收斂（見 B_執行紀錄.md）。
@@ -65,7 +65,7 @@ log() { echo "[ycsb_trial $(date +%T)] $*"; }
 
 ssh_src true || { echo "dst→src 免密碼 ssh 未設（ssh-copy-id $SRC）"; exit 1; }
 ssh_src "sudo -n true" || { echo "source 的 sudo 需免密碼：echo '$USER ALL=(ALL) NOPASSWD: ALL' | sudo tee /etc/sudoers.d/pclive"; exit 1; }
-[[ -x "$C_DIR/trial_run.sh" ]] || { echo "找不到 $C_DIR/trial_run.sh（把 C 的資料夾複製到 destination，設 C_DIR）"; exit 1; }
+[[ -x "$C_DIR/trial_run.sh" ]] || { echo "找不到 $C_DIR/trial_run.sh（把 scripts/benchmark 複製到 destination，設 C_DIR）"; exit 1; }
 
 # 1. 版本與 RP（兩台）
 log "切換 $V、RP=$RP_ARG"

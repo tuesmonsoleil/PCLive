@@ -3,7 +3,7 @@
 # setup_bundle.sh — 在 SOURCE 上執行一次：建立 Redis container 的 OCI bundle
 #
 # 【為什麼需要】
-#   A 交接時 /srv/pclive/rootfs 只有測試檔，沒有 container。runc 需要一個
+#   原始 VM 映像中 /srv/pclive/rootfs 只有測試檔，沒有 container。runc 需要一個
 #   "bundle" 目錄：config.json（container 設定）+ rootfs/（container 的檔案系統）。
 #   我們直接把 NFS 匯出的 /srv/pclive/rootfs 當 bundle 目錄，
 #   Destination 掛載到 /mnt/pclive/rootfs 後就看得到同一份（config.env 不用改）。
@@ -26,7 +26,7 @@ RUNC="$(getent passwd "${SUDO_USER:-root}" | cut -d: -f6)/PCLive/pc_live/runc/ru
 ALPINE_VER=3.19.1
 ALPINE_URL="https://dl-cdn.alpinelinux.org/alpine/v3.19/releases/x86_64/alpine-minirootfs-${ALPINE_VER}-x86_64.tar.gz"
 
-# 0) 清掉 A 留下的測試檔，避免混淆
+# 0) 清掉原有的測試檔，避免混淆
 rm -f "$BUNDLE/test.txt" "$BUNDLE/destination-test.txt"
 
 # 1) container 的檔案系統

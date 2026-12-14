@@ -1,8 +1,8 @@
 # 無遷移基準與單機 checkpoint/restore
 
-> 2026-11-29｜C｜在 C 的兩台 VMware VM（Source 192.168.152.130、Destination 192.168.152.131，各 2 vCPU、5.8 GB）。原始數據在 `results/raw/no-migration/`，圖在 `results/no-migration/`。
+> 2026-11-29｜在另一組 VMware VM（Source 192.168.152.130、Destination 192.168.152.131，各 2 vCPU、5.8 GB）。原始數據在 `results/raw/no-migration/`，圖在 `results/no-migration/`。
 
-這些實驗不含遷移，用途是：確認量測腳本正確、提供「沒有遷移時」的對照值，以及驗證 CRIU 在有負載時需要哪些設定。正式的遷移結果以 B 的 50＋12 個 trial 為準。
+這些實驗不含遷移，用途是：確認量測腳本正確、提供「沒有遷移時」的對照值，以及驗證 CRIU 在有負載時需要哪些設定。正式的遷移結果以 50＋12 個 trial 為準。
 
 ## 1. 無遷移基準：5 種讀寫比 × 5 次（`base_r<讀%>_<次>`）
 
@@ -18,7 +18,7 @@
 
 - PING（每 10 ms）：25 次 × 約 6,000 個探測全部成功（0 次失敗），RTT 中位數約 0.28 ms。
 - **吞吐量不隨讀寫比變化**：Source CPU 只用到約 28%，瓶頸在 client（4 執行緒 × 每次約 0.48 ms ≈ 8,300 ops/s）。
-- 這也說明 B 為何要限速：不限速時寫入量大，pre-copy 每輪都要重送大量 dirty 頁而不收斂；B 改用 2,000 ops/s。
+- 這也說明 遷移實驗為何要限速：不限速時寫入量大，pre-copy 每輪都要重送大量 dirty 頁而不收斂；遷移實驗改用 2,000 ops/s。
 
 圖：`fig_throughput.png`（各讀寫比吞吐量）、`fig_mem_peak.png`（Source 記憶體峰值）、`fig_timeline_r90.png`（90:10 第 1 次的時間軸）。
 
@@ -37,7 +37,7 @@
 - 兩種量法只差約 40 ms，表示 PING 量測可以當作 downtime 的交叉驗證。
 - `cr_local_r90_1` 是先前失敗的那次（`In-flight connection`），加上 `skip-in-flight` 後才有 `_2` 的成功結果；`_1` 的 `events.txt` 因當時紀錄的 bug 誤寫為 `rc=0`。
 
-## 3. 試跑時確認的設定（B 的腳本也採用）
+## 3. 試跑時確認的設定（遷移腳本也採用）
 
 | 問題 | 解法 |
 |---|---|

@@ -1,13 +1,13 @@
 # 環境建置、重跑指令與實驗紀錄
 
-> 狀態（2026-12-02）：baseline、PCLive 都可以穩定跨 VM 遷移；650MB 各跑 5 次：baseline 2.064 s vs PCLive 0.471 s。pclive_g 失敗（列為限制）。自動化實驗用 `run_experiment.sh`（見 `06_run_experiment腳本說明_給C.md`）。文件總覽見 `00_交付總覽與檔案索引.md`。
+> 狀態（2026-12-02）：baseline、PCLive 都可以穩定跨 VM 遷移；650MB 各跑 5 次：baseline 2.064 s vs PCLive 0.471 s。pclive_g 失敗（列為限制）。自動化實驗用 `run_experiment.sh`（見 `scripts/migration/run_experiment.sh` 檔頭說明）。
 
 ## 1. 環境
 
 | 項目 | 設定 |
 |---|---|
 | 主機 | Windows 11，VirtualBox 7.2.20；**必須關閉 Hyper-V**（`bcdedit /set hypervisorlaunchtype off` 後重開機），否則 VM 極慢或卡死 |
-| VM | A 交接的 OVF 匯入；Ubuntu 20.04.6、kernel 5.15.0-139、6GB RAM、2 vCPU；登入帳號 `student`（密碼問 A） |
+| VM | 以 OVF 匯入；Ubuntu 20.04.6、kernel 5.15.0-139、6GB RAM、2 vCPU；登入帳號 `student`（密碼另行提供） |
 | 網路 | VirtualBox「NAT 網路」`pclive`（10.0.50.0/24，DHCP）。Source 10.0.50.3、Destination 10.0.50.4 |
 | SSH | 連接埠轉送：Windows `ssh -p 2222 student@127.0.0.1` → Source；`-p 2223` → Destination |
 | NFS | Source 匯出 `/srv/pclive/rootfs`（`10.0.50.0/24(rw,sync,no_subtree_check,no_root_squash)`）；Destination 掛到 `/mnt/pclive/rootfs` |
@@ -104,10 +104,10 @@ sudo runc kill redis KILL; sleep 1; sudo runc delete -f redis
   | 4 | 4.09 / 4.46 / 6.88 s | 4.46 s | 2079 MB |
   - 縮小 hot set 後 downtime 略降（中位數 7–9 s → 4.5–6 s），但每輪 pre-dump 仍要 4–9 s，dirty 量還是沒收斂；3 次之間差異大於 RP 之間的差異，**看不出 RP 效果**
   - **原因（predump_stats.csv 的 sent_kb）**：第 1 輪約 780 MB，第 2–5 輪每輪仍有 **580–750 MB**，等於每輪幾乎整份記憶體都是 dirty。redis-benchmark 不限速（約 10 萬 ops/s × 1KB ≈ 100 MB/s 寫入），而且 Redis 覆寫 value 時會配置新的記憶體、碰到新的頁，所以寫入速度 ≈ 傳輸速度，pre-copy 無法收斂（VM 遷移經典的不收斂情況）
-  - 結論：要看 RP 效果，寫入必須**限速**。改用 YCSB 的 `-target <ops/s>`（等 C），建議 1000–5000 ops/s
+  - 結論：要看 RP 效果，寫入必須**限速**。改用 YCSB 的 `-target <ops/s>`，建議 1000–5000 ops/s
   - `display-stats` 的欄位（pages_written 等）沒有出現在 log，目前只有 `sent_kb` 可用，已足夠估 dirty 量
-- [x] **YCSB 整合（12/02）**：C 的 YCSB/PING/monitor 腳本接到 B 的遷移腳本，client 放在 **Destination**（不能放在被遷移的 Source），連 Source `10.0.50.3`；PING 用 `PING_HOSTS=src,dst`，遷移後自動改連 Destination。入口 `scripts/migration/ycsb_trial.sh`（單次）、`scripts/migration/ycsb_batch.sh`（批次，已 OK 的 tag 略過、失敗重試 2 次）；說明見 `05_YCSB整合說明_給C.md`。`ycsb_trial.sh --migrate` 會 ssh 到 Source 跑 `src_migrate.sh`，再把時間戳轉成 `events.txt`（`iter_start 5`＝`downtime_begin`、`last_byte_received`＝`images_sent`（PCLive 用 `final_dump_end`）、`restore_end`＝`service_up`）。對 C 的 `trial_run.sh` 只改一處：`ALLOW_YCSB_FAIL=1` 時不要求 YCSB 有 summary（遷移後連線被關，YCSB 本來就會出錯）
-  - 參數：`RECORDS=400000`（約 400MB；C 原本 100 萬筆會超過 destination tmpfs 3g）、`TARGET_OPS=2000`、`THREADS=4`、`DURATION=90`、遷移在 YCSB 開始後 15 s 觸發。每個 trial 約 3.6 分鐘（load 約 1.8 分鐘）
+- [x] **YCSB 整合（12/02）**：YCSB/PING/monitor 量測腳本接到遷移腳本，client 放在 **Destination**（不能放在被遷移的 Source），連 Source `10.0.50.3`；PING 用 `PING_HOSTS=src,dst`，遷移後自動改連 Destination。入口 `scripts/migration/ycsb_trial.sh`（單次）、`scripts/migration/ycsb_batch.sh`（批次，已 OK 的 tag 略過、失敗重試 2 次）；說明見 `05_YCSB整合說明_給C.md`。`ycsb_trial.sh --migrate` 會 ssh 到 Source 跑 `src_migrate.sh`，再把時間戳轉成 `events.txt`（`iter_start 5`＝`downtime_begin`、`last_byte_received`＝`images_sent`（PCLive 用 `final_dump_end`）、`restore_end`＝`service_up`）。對 `trial_run.sh` 只改一處：`ALLOW_YCSB_FAIL=1` 時不要求 YCSB 有 summary（遷移後連線被關，YCSB 本來就會出錯）
+  - 參數：`RECORDS=400000`（約 400MB；原本規劃的 100 萬筆會超過 destination tmpfs 3g）、`TARGET_OPS=2000`、`THREADS=4`、`DURATION=90`、遷移在 YCSB 開始後 15 s 觸發。每個 trial 約 3.6 分鐘（load 約 1.8 分鐘）
   - 單次結果（400MB、90% 讀）：baseline downtime 2.747 s（PING 最長中斷 2.73 s）vs PCLive 0.775 s（0.74 s）→ 約 3.5×，資料完整。smoke（100MB）PCLive 0.54 s（4 執行緒）、1.0 s（1 執行緒）
   - **已知偶發問題**（各 1 次，重跑未重現）：① PCLive restore 在第 3 輪 segfault，`criu/mem.c:1568` 的 `BUG_ON(!src_vma->e->is_deleted)`（`prst_read_pages`）：還原後續輪的頁時，目標 VMA 的鄰居不是「已刪除的 VMA」，推測是 Redis 在輪與輪之間改變了 VMA 配置，PCLive 只處理特定情況；② 一次 downtime 22.4 s：`restore.log` 在 `mnt: Switching to new ns to clean ghosts` 到 `Unlock network` 之間靜默 21.8 s，原因未查出。批次腳本遇到失敗會重試，仍失敗的記到 `failed.txt`
   - 清理注意：criu-root 殘留掛載時 `pkill -f` 可能比對到自己的 shell（顯示 `Killed`），可忽略；仍須確認 `grep -c criu-root /proc/mounts` 為 0

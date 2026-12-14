@@ -1,6 +1,6 @@
 # PCLive restore 失敗原因驗證
 
-> 作者：B｜2026-12-03｜目的：驗證批次實驗中 PCLive「遷移逾時」是否都是同一個 restore 錯誤。原始證據在 `results/raw/failure-evidence/`（`results/failure_evidence/`）。
+> 2026-12-03｜目的：驗證批次實驗中 PCLive「遷移逾時」是否都是同一個 restore 錯誤。原始證據在 `results/raw/failure-evidence/`。
 
 ## 結論（只含證據支持的部分）
 1. **重現到的 3 次失敗，`restore.log` 都是同一個錯誤**：`Error (criu/mem.c:1568): BUG at criu/mem.c:1568`，緊接著 `Error (criu/cr-restore.c:1537): <pid> killed by signal 11: Segmentation fault`。
