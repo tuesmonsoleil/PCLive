@@ -43,6 +43,16 @@ results/
 presentation/       Final slides, design slides, demo video
 ```
 
+## VM images
+
+The two pre-built VMs (source and destination, OVF + VMDK) are too large for git and are hosted separately:
+
+| File | Size | Download |
+|---|---|---|
+| `PCLive-Handoff.zip` | 10.6 GiB (11,331,586,451 bytes) | [Google Drive](https://drive.google.com/file/d/1iwrnFFkbX2oTuGIlXbCwXBf2pvmjtsUJ/view?usp=drivesdk) |
+
+Import and network/NFS setup: [`docs/environment/environment-setup.md`](docs/environment/environment-setup.md).
+
 ## Quick start
 
 Environment: two Ubuntu 20.04.6 VMs (kernel 5.15, 2 vCPU, 6 GB), source exports the container rootfs over NFS, both have the `baseline`, `pc_live` and `pc_live_g` builds under `~/PCLive`. See [`docs/environment/environment-setup.md`](docs/environment/environment-setup.md).
